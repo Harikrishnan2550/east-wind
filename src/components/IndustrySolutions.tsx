@@ -7,6 +7,8 @@ interface IndustryItem extends PortfolioItem {
   num: string;
   riskFactor: string;
   accent: string;
+  accentLight: string;
+  accentBorder: string;
   icon: React.ReactNode;
 }
 
@@ -16,176 +18,166 @@ const industries: IndustryItem[] = [
     name: "Oil & Gas",
     category: "Intelligent Hydrocarbon Operations",
     imageTone: "blue",
-    overview: [
-      "From upstream wellheads to downstream refineries, we deploy intrinsically safe instrumentation, wireless gas loops, and predictive AI analytics to prevent catastrophes and ensure continuous uptime."
-    ],
-    features: [
-      "MIMES Wireless Gas Telemetry",
-      "Tridiagonal AI Anomaly Forecaster",
-      "Pepperl+Fuchs Ex-Mobility Devices"
-    ],
+    overview: ["From upstream wellheads to downstream refineries, we deploy intrinsically safe instrumentation, wireless gas loops, and predictive AI analytics to prevent catastrophes and ensure continuous uptime."],
+    features: ["MIMES Wireless Gas Telemetry", "Tridiagonal AI Anomaly Forecaster", "Pepperl+Fuchs Ex-Mobility Devices"],
     applications: ["CLASSIFICATION: ZONE 0 HAZARDS"],
-    benefits: [
-      {
-        value: "0.8s",
-        label: "Hazard Propagation Detection Latency"
-      }
-    ],
+    benefits: [{ value: "0.8s", label: "Hazard Propagation Detection Latency" }],
     num: "01",
     riskFactor: "CLASSIFICATION: ZONE 0 HAZARDS",
     accent: "#1e3e8f",
+    accentLight: "rgba(30,62,143,0.06)",
+    accentBorder: "rgba(30,62,143,0.22)",
     icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M12 22a7 7 0 0 0 7-7c0-4.3-7-11-7-11S5 10.7 5 15a7 7 0 0 0 7 7z" />
       </svg>
-    )
+    ),
+    solutions: [
+      { name: "Wireless Gas Detection", href: "/solutions/gas-detection" },
+      { name: "Plant Operations Systems", href: "/solutions/mimes" },
+      { name: "Toxic Gas Refuge Systems", href: "/solutions/temporary-refuge-shelters" },
+      { name: "Tank Farm Fire Fighting", href: "/solutions/oneseven" },
+      { name: "Analyzer Shelters", href: "/solutions/tgr" },
+      { name: "HSE Consultancy", href: "/solutions/testing-maintenance" },
+    ],
   },
   {
     id: "offshore",
-    name: "Offshore Operations",
+    name: "Marine Operations",
     category: "Harsh Deepwater Infrastructure Resilience",
     imageTone: "orange",
-    overview: [
-      "Offshore platforms face extreme salt atmospheres and remote operating conditions. We provide robust wireless mesh systems for structural integrity and high-expansion foam systems for rapid deck fire extinguishing."
-    ],
-    features: [
-      "One Seven Deck CAFS Systems",
-      "TGR Acoustic Emission Sensors",
-      "Xshielder Industrial Cybersecurity"
-    ],
+    overview: ["Offshore platforms and marine vessels face extreme salt atmospheres and remote operating conditions. We provide robust damage control systems, air loops, and high-expansion foam systems for rapid extinguishing."],
+    features: ["One Seven Deck CAFS Systems", "TGR Acoustic Emission Sensors", "Xshielder Industrial Cybersecurity"],
     applications: ["CLASSIFICATION: EXPLOSIVE DECK HAZARDS"],
-    benefits: [
-      {
-        value: "99.85%",
-        label: "Remote Telemetry Link Uptime"
-      }
-    ],
+    benefits: [{ value: "99.85%", label: "Remote Telemetry Link Uptime" }],
     num: "02",
     riskFactor: "CLASSIFICATION: EXPLOSIVE DECK HAZARDS",
-    accent: "#c2410c",
+    accent: "#b45309",
+    accentLight: "rgba(180,83,9,0.06)",
+    accentBorder: "rgba(180,83,9,0.22)",
     icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M2 20h20M6 20v-8h12v8M12 12V4h6v8M4 20l4-4M20 20l-4-4" />
       </svg>
-    )
+    ),
+    solutions: [
+      { name: "Damage Control Systems", href: "/solutions/diving-equipments" },
+      { name: "Wireless Infrastructure", href: "/solutions/flow-metering-skids" },
+      { name: "TGR Systems", href: "/solutions/temporary-refuge-shelters" },
+      { name: "Air Loop Systems", href: "/solutions/breathing-air-cascade-systems" },
+      { name: "Breathing Air Systems", href: "/solutions/nardi" },
+    ],
   },
   {
     id: "utilities",
     name: "Utilities & Power",
     category: "Critical Grid Asset Safeguarding",
     imageTone: "blue",
-    overview: [
-      "Securing electrical substations, gas pipelines, and water treatment systems. We deploy structural integrity modules, distributed cyber-physical safety systems, and automated thermal monitoring."
-    ],
-    features: [
-      "E-House Blast-Rated Substations",
-      "Thermal Anomaly Infrared Cameras",
-      "MIMES Wireless Substation Network"
-    ],
+    overview: ["Securing electrical substations, gas pipelines, and water treatment systems. We deploy structural integrity modules, distributed cyber-physical safety systems, and automated thermal monitoring."],
+    features: ["E-House Blast-Rated Substations", "Thermal Anomaly Infrared Cameras", "MIMES Wireless Substation Network"],
     applications: ["CLASSIFICATION: GRID INTERDEPENDENCY"],
-    benefits: [
-      {
-        value: "0.2s",
-        label: "Automatic Transformer Trip-Out Isolation"
-      }
-    ],
+    benefits: [{ value: "0.2s", label: "Automatic Transformer Trip-Out Isolation" }],
     num: "03",
     riskFactor: "CLASSIFICATION: GRID INTERDEPENDENCY",
     accent: "#1e3e8f",
+    accentLight: "rgba(30,62,143,0.06)",
+    accentBorder: "rgba(30,62,143,0.22)",
     icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
       </svg>
-    )
+    ),
+    solutions: [
+      { name: "Sampling Systems", href: "/solutions/environmental-analysers" },
+      { name: "Wireless Infrastructure", href: "/solutions/flow-metering-skids" },
+      { name: "Smart Facilities", href: "/solutions/test-equipment-workshop-software" },
+      { name: "Digital Mobility Solutions", href: "/solutions/explosion-proof-mobility" },
+    ],
   },
   {
     id: "defense",
     name: "Defense & Border Security",
     category: "National Level Asset Hardening",
     imageTone: "orange",
-    overview: [
-      "Providing high-grade perimeter defense, secure wireless telemetry backbones, and blast-resistant modular security offices that adhere to Saudi Military Security Standards."
-    ],
-    features: [
-      "HCIS Approved Fencing Integrations",
-      "Blast-Resistant Modular Guard Shelters",
-      "Xshielder Tactical Cyber Defense"
-    ],
+    overview: ["Providing high-grade perimeter defense, secure wireless telemetry backbones, and blast-resistant modular security offices that adhere to Saudi Military Security Standards."],
+    features: ["HCIS Approved Fencing Integrations", "Blast-Resistant Modular Guard Shelters", "Xshielder Tactical Cyber Defense"],
     applications: ["CLASSIFICATION: HIGH-GRADE SECURITY"],
-    benefits: [
-      {
-        value: "100%",
-        label: "HCIS SEC-02 Compliance Certification"
-      }
-    ],
+    benefits: [{ value: "100%", label: "HCIS SEC-02 Compliance Certification" }],
     num: "04",
     riskFactor: "CLASSIFICATION: HIGH-GRADE SECURITY",
-    accent: "#c2410c",
+    accent: "#b45309",
+    accentLight: "rgba(180,83,9,0.06)",
+    accentBorder: "rgba(180,83,9,0.22)",
     icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
       </svg>
-    )
+    ),
+    solutions: [
+      { name: "Secure Wireless Telemetry", href: "/solutions/mimes" },
+      { name: "Blast-Resistant Guard Shelters", href: "/solutions/tgr" },
+      { name: "Tactical Cyber Defense", href: "/solutions/xshielder" },
+      { name: "HCIS Approved Fencing", href: "/solutions/hipps" },
+    ],
   },
   {
     id: "civil-defense",
     name: "Civil Defense",
     category: "Metropolitan Safety Infrastructure",
     imageTone: "red",
-    overview: [
-      "Equipping fire departments and municipal services with state-of-the-art emergency command systems, high-efficiency water-saving CAFS vehicles, and smart responder telemetry."
-    ],
-    features: [
-      "Rosenbauer Specialized Cabins",
-      "One Seven CAFS Tactical Systems",
-      "Intrinsically Safe Crew Telemetry"
-    ],
+    overview: ["Equipping fire departments and municipal services with state-of-the-art emergency command systems, high-efficiency water-saving CAFS vehicles, and smart responder telemetry."],
+    features: ["Rosenbauer Specialized Cabins", "One Seven CAFS Tactical Systems", "Intrinsically Safe Crew Telemetry"],
     applications: ["CLASSIFICATION: URBAN HAZARD MITIGATION"],
-    benefits: [
-      {
-        value: "-80%",
-        label: "Water Usage Reduction in Extinguishing"
-      }
-    ],
+    benefits: [{ value: "-80%", label: "Water Usage Reduction in Extinguishing" }],
     num: "05",
     riskFactor: "CLASSIFICATION: URBAN HAZARD MITIGATION",
     accent: "#991b1b",
+    accentLight: "rgba(153,27,27,0.06)",
+    accentBorder: "rgba(153,27,27,0.22)",
     icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" />
       </svg>
-    )
+    ),
+    solutions: [
+      { name: "AI Integrated Fire Trucks", href: "/solutions/oneseven" },
+      { name: "Rescue Intervention Vehicles", href: "/solutions/rescue-tool-kit" },
+      { name: "CAFS Systems", href: "/solutions/oneseven" },
+      { name: "SCBA Vehicles", href: "/solutions/self-contained-breathing-apparatus" },
+      { name: "CBRN Vehicles", href: "/solutions/chemical-protective-suits" },
+      { name: "Emergency Response Systems", href: "/solutions/thermal-imaging-camera" },
+    ],
   },
   {
     id: "smart-facilities",
     name: "Smart Industrial Facilities",
     category: "Automated Facility Health & Security",
     imageTone: "red",
-    overview: [
-      "Deploying enterprise digital twins, automated AI permit-to-work checklists, and wireless acoustic leak sensors inside modern petrochemical plants and factories to maximize safety."
-    ],
-    features: [
-      "Tridiagonal Machine Learning Diagnostics",
-      "Nardi Compressed Gases Systems",
-      "Smart Digital Permit-to-Work Tracking"
-    ],
+    overview: ["Deploying enterprise digital twins, automated AI permit-to-work checklists, and wireless acoustic leak sensors inside modern petrochemical plants and factories to maximize safety."],
+    features: ["Tridiagonal Machine Learning Diagnostics", "Nardi Compressed Gases Systems", "Smart Digital Permit-to-Work Tracking"],
     applications: ["CLASSIFICATION: PROCESS RELIABILITY"],
-    benefits: [
-      {
-        value: "42%",
-        label: "Preventive Maintenance Cost Reduction"
-      }
-    ],
+    benefits: [{ value: "42%", label: "Preventive Maintenance Cost Reduction" }],
     num: "06",
     riskFactor: "CLASSIFICATION: PROCESS RELIABILITY",
     accent: "#991b1b",
+    accentLight: "rgba(153,27,27,0.06)",
+    accentBorder: "rgba(153,27,27,0.22)",
     icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M22 21H2V3l7 4v3l7-4v3l6-4v18z M17 14h2v2h-2z M12 14h2v2h-2z M7 14h2v2h-2z" />
       </svg>
-    )
-  }
+    ),
+    solutions: [
+      { name: "Smart Factories", href: "/solutions/test-equipment-workshop-software" },
+      { name: "Plant AI", href: "/solutions/tridiagonal" },
+      { name: "Wireless Gas Detection", href: "/solutions/gas-detection" },
+      { name: "Industrial Wireless Networks", href: "/solutions/mimes" },
+      { name: "Emergency Response Systems", href: "/solutions/fire-gas-systems" },
+    ],
+  },
 ];
+
+// ─── Telemetry Hub Visual ────────────────────────────────────────────────────
 
 function TelemetryHubVisual({
   activeId,
@@ -199,191 +191,417 @@ function TelemetryHubVisual({
   const [hoveredId, setHoveredId] = useState<string | null>(null);
 
   const nodeCoords = [
-    { x: 520, y: 280, textX: 550, textY: 285, textAnchor: "start" },
-    { x: 410, y: 393, textX: 435, textY: 415, textAnchor: "start" },
-    { x: 190, y: 393, textX: 165, textY: 415, textAnchor: "end" },
-    { x: 80, y: 280, textX: 50, textY: 285, textAnchor: "end" },
-    { x: 190, y: 167, textX: 165, textY: 155, textAnchor: "end" },
-    { x: 410, y: 167, textX: 435, textY: 155, textAnchor: "start" }
+    { x: 520, y: 280 },
+    { x: 410, y: 393 },
+    { x: 190, y: 393 },
+    { x: 80,  y: 280 },
+    { x: 190, y: 167 },
+    { x: 410, y: 167 },
   ] as const;
 
   return (
-    <div className="relative w-full h-full flex justify-center items-center bg-black/[0.01] rounded-2xl p-3 border border-dashed border-black/5 min-h-[200px]">
-      <svg
-        viewBox="0 100 600 360"
-        className="w-full max-w-[500px] h-auto overflow-visible"
-      >
-        <defs>
-          <radialGradient id="hubGradient" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stopColor="#ffffff" />
-            <stop offset="85%" stopColor="#f8fafc" />
-            <stop offset="100%" stopColor="#f1f5f9" />
-          </radialGradient>
-        </defs>
+    <div
+      className="relative w-full h-full flex justify-center items-center rounded-[24px] overflow-hidden min-h-[190px]"
+      style={{
+        background: "linear-gradient(150deg, #ffffff 0%, #f4f7fd 50%, #edf1fa 100%)",
+        border: "1px solid rgba(255,255,255,0.95)",
+        boxShadow:
+          "0 0 0 1px rgba(30,62,143,0.07), 0 4px 24px rgba(30,62,143,0.07), 0 1px 2px rgba(0,0,0,0.04), inset 0 1px 0 rgba(255,255,255,1)",
+      }}
+    >
+      {/* Subtle inner color grading overlays */}
+      <div
+        className="absolute inset-0 pointer-events-none"
+        style={{
+          background:
+            "radial-gradient(ellipse at 80% 10%, rgba(56,130,243,0.06) 0%, transparent 50%), radial-gradient(ellipse at 10% 90%, rgba(226,232,245,0.5) 0%, transparent 50%)",
+        }}
+      />
 
-        <line x1="300" y1="100" x2="300" y2="460" stroke="rgba(2, 132, 199, 0.04)" strokeWidth="1" strokeDasharray="3 6" />
-        <line x1="50" y1="280" x2="550" y2="280" stroke="rgba(2, 132, 199, 0.04)" strokeWidth="1" strokeDasharray="3 6" />
+      {/* Dot grid */}
+      <div
+        className="absolute inset-0 pointer-events-none"
+        style={{
+          backgroundImage: "radial-gradient(circle, rgba(30,62,143,0.07) 1px, transparent 1px)",
+          backgroundSize: "22px 22px",
+        }}
+      />
 
-        <ellipse cx="300" cy="280" rx="220" ry="130" stroke="rgba(2, 132, 199, 0.08)" fill="none" strokeWidth="1.5" strokeDasharray="4 6" />
-        <ellipse cx="300" cy="280" rx="150" ry="90" stroke="rgba(2, 132, 199, 0.04)" fill="none" strokeWidth="1" />
-        <ellipse cx="300" cy="280" rx="260" ry="155" stroke="rgba(2, 132, 199, 0.03)" fill="none" strokeWidth="1" />
+      {/* Top accent rule */}
+      <div
+        className="absolute top-0 left-0 right-0 h-[2px] rounded-t-[24px]"
+        style={{
+          background:
+            "linear-gradient(90deg, transparent 10%, rgba(30,62,143,0.25) 40%, rgba(180,83,9,0.18) 70%, transparent 90%)",
+        }}
+      />
 
-        <circle r="4" fill="var(--color-accent-blue)" opacity="0.4" className="animate-pulse-opacity">
-          <animateMotion dur="16s" repeatCount="indefinite" path="M 80,280 A 220,130 0 1,0 520,280 A 220,130 0 1,0 80,280" />
-        </circle>
-        <circle r="3" fill="var(--color-accent-orange)" opacity="0.4" className="animate-pulse-opacity">
-          <animateMotion dur="24s" repeatCount="indefinite" begin="-8s" path="M 80,280 A 220,130 0 1,0 520,280 A 220,130 0 1,0 80,280" />
-        </circle>
+      <div className="relative w-full max-w-[780px] aspect-[800/370] h-auto p-2">
+        <svg viewBox="-100 95 800 370" className="w-full h-full overflow-visible">
+          <defs>
+            <radialGradient id="hubGradientPremium" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stopColor="#ffffff" />
+              <stop offset="60%" stopColor="#f4f7fd" />
+              <stop offset="100%" stopColor="#e8eef8" />
+            </radialGradient>
+            <radialGradient id="hubRingGrad" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stopColor="rgba(30,62,143,0.12)" />
+              <stop offset="100%" stopColor="rgba(30,62,143,0.03)" />
+            </radialGradient>
+            <filter id="hubShadowPremium" x="-20%" y="-20%" width="140%" height="140%">
+              <feDropShadow dx="0" dy="3" stdDeviation="8" floodColor="rgba(30,62,143,0.12)" />
+            </filter>
+            <filter id="nodeGlow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="3" result="blur" />
+              <feComposite in="SourceGraphic" in2="blur" operator="over" />
+            </filter>
+            <linearGradient id="inactiveNodeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stopColor="#ffffff" />
+              <stop offset="100%" stopColor="#eef2fc" />
+            </linearGradient>
+          </defs>
 
-        <circle cx="130" cy="180" r="1.5" fill="var(--color-accent-blue)" opacity="0.3" className="animate-pulse-opacity" />
-        <circle cx="480" cy="180" r="1.5" fill="var(--color-accent-orange)" opacity="0.3" className="animate-pulse-opacity" />
-        <circle cx="100" cy="380" r="1.5" fill="var(--color-accent-red)" opacity="0.3" className="animate-pulse-opacity" />
-        <circle cx="500" cy="370" r="1.5" fill="var(--color-accent-blue)" opacity="0.3" className="animate-pulse-opacity" />
+          {/* Guide lines */}
+          <line x1="300" y1="100" x2="300" y2="460" stroke="rgba(30,62,143,0.04)" strokeWidth="1" strokeDasharray="3 9" />
+          <line x1="50"  y1="280" x2="550" y2="280" stroke="rgba(30,62,143,0.04)" strokeWidth="1" strokeDasharray="3 9" />
 
-        {items.map((indItem, idx) => {
-          const ind = indItem as IndustryItem;
-          const isHovered = hoveredId === ind.id;
-          const isActive = activeId === ind.id;
-          const isHighlighted = isHovered || isActive;
-          const coords = nodeCoords[idx];
+          {/* Orbit rings */}
+          <ellipse cx="300" cy="280" rx="260" ry="155" stroke="rgba(30,62,143,0.03)" fill="none" strokeWidth="1" />
+          <ellipse cx="300" cy="280" rx="220" ry="130" stroke="rgba(30,62,143,0.07)" fill="none" strokeWidth="1" strokeDasharray="5 8" />
+          <ellipse cx="300" cy="280" rx="150" ry="90"  stroke="rgba(30,62,143,0.04)" fill="none" strokeWidth="1" />
 
-          return (
-            <line
-              key={`line-${ind.id}`}
-              x1="300"
-              y1="280"
-              x2={coords.x}
-              y2={coords.y}
-              stroke={isHighlighted ? ind.accent : "rgba(0, 0, 0, 0.08)"}
-              strokeWidth={isHighlighted ? "2" : "1"}
-              strokeDasharray={isHighlighted ? "6 6" : "none"}
-              className={`transition-all duration-300 ${isHighlighted ? "animate-line-flow" : ""}`}
-            />
-          );
-        })}
+          {/* Animated orbit particles */}
+          <circle r="2.5" fill="rgba(30,62,143,0.30)">
+            <animateMotion dur="18s" repeatCount="indefinite" path="M 80,280 A 220,130 0 1,0 520,280 A 220,130 0 1,0 80,280" />
+          </circle>
+          <circle r="2" fill="rgba(180,83,9,0.28)">
+            <animateMotion dur="26s" repeatCount="indefinite" begin="-9s" path="M 80,280 A 220,130 0 1,0 520,280 A 220,130 0 1,0 80,280" />
+          </circle>
+          <circle r="1.5" fill="rgba(153,27,27,0.22)">
+            <animateMotion dur="32s" repeatCount="indefinite" begin="-15s" path="M 80,280 A 220,130 0 1,1 520,280 A 220,130 0 1,1 80,280" />
+          </circle>
 
-        <g className="cursor-default">
-          <circle
-            cx="300"
-            cy="280"
-            r="62"
-            fill="none"
-            stroke="var(--color-accent-blue)"
-            strokeWidth="1"
-            opacity="0.2"
-            className="origin-[300px_280px] animate-hub-pulse"
+          {/* Connector lines */}
+          {items.map((indItem, idx) => {
+            const ind = indItem as IndustryItem;
+            const lit = activeId === ind.id || hoveredId === ind.id;
+            const coords = nodeCoords[idx];
+            return (
+              <line
+                key={`line-${ind.id}`}
+                x1="300" y1="280" x2={coords.x} y2={coords.y}
+                stroke={lit ? ind.accent : "rgba(30,62,143,0.08)"}
+                strokeWidth={lit ? "2" : "1"}
+                strokeDasharray={lit ? "4 4" : "none"}
+                opacity={lit ? 1 : 0.7}
+                style={{ transition: "stroke 300ms, stroke-width 300ms, opacity 300ms" }}
+              />
+            );
+          })}
+
+          {/* Hub outer pulse ring */}
+          <circle cx="300" cy="280" r="72" fill="none" stroke="url(#hubRingGrad)" strokeWidth="1.5" />
+          {/* Hub backdrop rings */}
+          <circle cx="300" cy="280" r="66" fill="rgba(255,255,255,0.55)" stroke="rgba(30,62,143,0.06)" strokeWidth="1" />
+          <circle cx="300" cy="280" r="58"
+            fill="url(#hubGradientPremium)"
+            stroke="rgba(30,62,143,0.18)"
+            strokeWidth="1.5"
+            filter="url(#hubShadowPremium)"
           />
-          <circle cx="300" cy="280" r="54" fill="#ffffff" stroke="rgba(2, 132, 199, 0.12)" strokeWidth="1" />
-          <circle
-            cx="300"
-            cy="280"
-            r="48"
-            fill="url(#hubGradient)"
-            stroke="var(--color-accent-blue)"
-            strokeWidth="2.5"
-            style={{
-              filter: "drop-shadow(0 6px 16px rgba(2, 132, 199, 0.15))"
-            }}
-          />
-          <text x="300" y="271" textAnchor="middle" className="font-mono text-[0.58rem] font-extrabold fill-[#0f172a] tracking-widest">INDUSTRIAL</text>
-          <text x="300" y="283" textAnchor="middle" className="font-mono text-[0.58rem] font-extrabold fill-[#0f172a] tracking-widest">INTELLIGENCE</text>
-          <text x="300" y="296" textAnchor="middle" className="font-mono text-[0.58rem] font-extrabold fill-[var(--color-accent-blue)] tracking-widest">PLATFORM</text>
-        </g>
+          {/* Hub inner accent ring */}
+          <circle cx="300" cy="280" r="52" fill="none" stroke="rgba(30,62,143,0.07)" strokeWidth="1" strokeDasharray="3 5" />
 
-        {items.map((indItem, idx) => {
-          const ind = indItem as IndustryItem;
-          const isHovered = hoveredId === ind.id;
-          const isActive = activeId === ind.id;
-          const isHighlighted = isHovered || isActive;
-          const coords = nodeCoords[idx];
+          {/* Hub labels */}
+          <text x="300" y="258" textAnchor="middle" fontSize="7.5" fontFamily="monospace" fontWeight="800" letterSpacing="2.5" fill="rgba(30,62,143,0.28)">INDUSTRIAL</text>
+          <text x="300" y="273" textAnchor="middle" fontSize="7.5" fontFamily="monospace" fontWeight="800" letterSpacing="2.5" fill="rgba(30,62,143,0.28)">INTELLIGENCE</text>
+          <text x="300" y="291" textAnchor="middle" fontSize="8" fontFamily="monospace" fontWeight="900" letterSpacing="3" fill="rgba(30,62,143,0.70)">PLATFORM</text>
 
-          return (
-            <g
-              key={`node-${ind.id}`}
-              onClick={() => setActiveId(ind.id)}
-              onMouseEnter={() => setHoveredId(ind.id)}
-              onMouseLeave={() => setHoveredId(null)}
-              className="cursor-pointer"
-            >
-              {isHighlighted && (
+          {/* Node circles */}
+          {items.map((indItem, idx) => {
+            const ind = indItem as IndustryItem;
+            const lit = activeId === ind.id || hoveredId === ind.id;
+            const coords = nodeCoords[idx];
+            return (
+              <g
+                key={`node-${ind.id}`}
+                onClick={() => setActiveId(ind.id)}
+                onMouseEnter={() => setHoveredId(ind.id)}
+                onMouseLeave={() => setHoveredId(null)}
+                className="cursor-pointer"
+              >
+                {/* Hit area */}
+                <circle cx={coords.x} cy={coords.y} r="52" fill="transparent" />
+
+                {/* Outer pulse ring */}
+                {lit && (
+                  <circle
+                    cx={coords.x} cy={coords.y} r="34"
+                    fill="none"
+                    stroke={ind.accent}
+                    strokeWidth="1.5"
+                    opacity="0.12"
+                  />
+                )}
+
+                {/* Mid ring on hover */}
+                {lit && (
+                  <circle
+                    cx={coords.x} cy={coords.y} r="28"
+                    fill="none"
+                    stroke={ind.accent}
+                    strokeWidth="1"
+                    opacity="0.22"
+                    strokeDasharray="3 4"
+                  />
+                )}
+
+                {/* Main node circle */}
                 <circle
-                  cx={coords.x}
-                  cy={coords.y}
-                  r="28"
-                  fill="none"
-                  stroke={ind.accent}
-                  strokeWidth="1.5"
-                  className="animate-node-pulse"
+                  cx={coords.x} cy={coords.y} r="22"
+                  fill={lit ? "#ffffff" : "url(#inactiveNodeGrad)"}
+                  stroke={lit ? ind.accent : "rgba(30,62,143,0.12)"}
+                  strokeWidth={lit ? "2" : "1.5"}
                   style={{
-                    transformOrigin: `${coords.x}px ${coords.y}px`
+                    transition: "all 0.3s ease",
+                    filter: lit
+                      ? `drop-shadow(0 4px 12px ${ind.accent}25)`
+                      : "drop-shadow(0 2px 4px rgba(30,62,143,0.08))",
                   }}
                 />
-              )}
 
-              <circle
-                cx={coords.x}
-                cy={coords.y}
-                r="20"
-                fill={isHighlighted ? "#ffffff" : "var(--color-bg-surface-elevated)"}
-                stroke={isHighlighted ? ind.accent : "var(--color-border-color)"}
-                strokeWidth={isHighlighted ? "2.5" : "1.5"}
-                style={{
-                  transition: "all 0.3s cubic-bezier(0.16, 1, 0.3, 1)",
-                  filter: isHighlighted ? `drop-shadow(0 4px 12px ${ind.accent}33)` : "none"
-                }}
-              />
+                {/* Node inner accent fill */}
+                {lit && (
+                  <circle
+                    cx={coords.x} cy={coords.y} r="22"
+                    fill={ind.accentLight}
+                  />
+                )}
 
-              <g
-                transform={`translate(${coords.x - 9}, ${coords.y - 9})`}
-                className="transition-colors duration-300"
-                style={{
-                  color: isHighlighted ? ind.accent : "var(--color-text-secondary)"
-                }}
-              >
-                {ind.icon}
+                {/* Icon */}
+                <g
+                  transform={`translate(${coords.x - 9}, ${coords.y - 9})`}
+                  style={{
+                    color: lit ? ind.accent : "#000000",
+                    transition: "color 300ms",
+                  }}
+                >
+                  {ind.icon}
+                </g>
               </g>
+            );
+          })}
+        </svg>
 
-              <text
-                x={coords.textX}
-                y={coords.textY}
-                textAnchor={coords.textAnchor}
-                className={`font-sans text-[0.75rem] transition-all duration-300 tracking-tight ${
-                  isHighlighted ? "font-bold fill-slate-900" : "font-semibold fill-[#64748b]"
-                }`}
+        {/* Node labels */}
+        <div className="absolute inset-0 pointer-events-none select-none hidden md:block">
+          {items.map((indItem, idx) => {
+            const ind = indItem as IndustryItem;
+            const lit = activeId === ind.id || hoveredId === ind.id;
+
+            let labelStyle: React.CSSProperties = {};
+            switch (idx) {
+              case 0: labelStyle = { left: "calc(77.5% + 28px)", top: "50%", transform: "translateY(-50%)", textAlign: "left" }; break;
+              case 1: labelStyle = { left: "calc(63.75% + 18px)", top: "calc(80.5% + 10px)", textAlign: "left" }; break;
+              case 2: labelStyle = { right: "calc(100% - 36.25% + 18px)", top: "calc(80.5% + 10px)", textAlign: "right" }; break;
+              case 3: labelStyle = { right: "calc(100% - 22.5% + 28px)", top: "50%", transform: "translateY(-50%)", textAlign: "right" }; break;
+              case 4: labelStyle = { right: "calc(100% - 36.25% + 18px)", bottom: "calc(100% - 19.5% + 10px)", textAlign: "right" }; break;
+              case 5: labelStyle = { left: "calc(63.75% + 18px)", bottom: "calc(100% - 19.5% + 10px)", textAlign: "left" }; break;
+            }
+            return (
+              <div
+                key={`label-${ind.id}`}
+                style={{
+                  ...labelStyle,
+                  color: lit ? ind.accent : "rgba(100,116,139,0.55)",
+                  transition: "color 300ms",
+                }}
+                className="absolute pointer-events-auto cursor-pointer font-sans tracking-tight leading-tight max-w-[130px] text-[0.85rem] font-bold"
+                onClick={() => setActiveId(ind.id)}
+                onMouseEnter={() => setHoveredId(ind.id)}
+                onMouseLeave={() => setHoveredId(null)}
               >
                 {ind.name}
-              </text>
-            </g>
-          );
-        })}
-      </svg>
+              </div>
+            );
+          })}
+        </div>
+      </div>
     </div>
   );
 }
 
-export default function IndustrySolutions() {
-  const handleRequestQuote = (item: PortfolioItem) => {
-    const contactSection = document.getElementById("contact-us");
-    if (contactSection) {
-      contactSection.scrollIntoView({ behavior: "smooth" });
-    } else {
-      const footerContact = document.querySelector("footer");
-      if (footerContact) {
-        footerContact.scrollIntoView({ behavior: "smooth" });
-      }
-    }
-  };
+// ─── Solution Cards ──────────────────────────────────────────────────────────
 
-  const handleTalkToExpert = (item: PortfolioItem) => {
-    const contactSection = document.getElementById("contact-us");
-    if (contactSection) {
-      contactSection.scrollIntoView({ behavior: "smooth" });
-    } else {
-      const footerContact = document.querySelector("footer");
-      if (footerContact) {
-        footerContact.scrollIntoView({ behavior: "smooth" });
-      }
-    }
+function SolutionCards({ activeItem }: { activeItem: IndustryItem }) {
+  const [hoveredIdx, setHoveredIdx] = useState<number | null>(null);
+
+  return (
+    <div className="w-full h-full py-2 px-1 max-sm:px-0">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 auto-rows-max">
+        {activeItem.solutions?.map((solution, i) => {
+          const isHovered = hoveredIdx === i;
+
+          return (
+            <a
+              key={solution.name}
+              href={solution.href}
+              className="group relative overflow-hidden flex flex-col justify-between"
+              style={{
+                padding: "16px 16px 14px 20px",
+                minHeight: "94px",
+                borderRadius: "16px",
+                // Crystalline card face — four-stop grade reads as polished material
+                background: isHovered
+                  ? "#ffffff"
+                  : "linear-gradient(145deg, #ffffff 0%, #f9fbfe 40%, #f3f6fc 75%, #edf1f9 100%)",
+                border: isHovered
+                  ? `1px solid ${activeItem.accentBorder}`
+                  : "1px solid rgba(203,215,235,0.6)",
+                // Multi-layer depth: contact shadow + diffused halo + two inset highlights
+                boxShadow: isHovered
+                  ? `0 4px 16px rgba(30,62,143,0.10),
+                     0 8px 32px rgba(30,62,143,0.07),
+                     0 1px 3px rgba(0,0,0,0.05),
+                     inset 0 1px 0 rgba(255,255,255,1),
+                     inset 0 0 0 0.5px rgba(255,255,255,0.8)`
+                  : `0 1px 2px rgba(30,62,143,0.04),
+                     0 2px 8px rgba(30,62,143,0.03),
+                     inset 0 1px 0 rgba(255,255,255,0.95),
+                     inset 0 0 0 0.5px rgba(255,255,255,0.6)`,
+                transform: isHovered ? "translateY(-3px)" : "translateY(0)",
+                // Spring overshoot on lift — premium micro-interaction feel
+                transition:
+                  "transform 280ms cubic-bezier(.22,.68,0,1.2), box-shadow 280ms ease, background 280ms ease, border-color 280ms ease",
+                textDecoration: "none",
+              }}
+              onMouseEnter={() => setHoveredIdx(i)}
+              onMouseLeave={() => setHoveredIdx(null)}
+            >
+              {/* ── Top sheen: light refraction line across the crown ── */}
+              <div
+                className="absolute top-0 left-0 right-0 h-px pointer-events-none"
+                style={{
+                  borderRadius: "16px 16px 0 0",
+                  background:
+                    "linear-gradient(90deg, transparent 5%, rgba(255,255,255,0.92) 38%, rgba(255,255,255,0.72) 68%, transparent 95%)",
+                }}
+              />
+
+              {/* ── Corner tonal grade — always-on, very subtle ── */}
+              <div
+                className="absolute inset-0 pointer-events-none rounded-[16px]"
+                style={{
+                  background:
+                    "radial-gradient(ellipse at 100% 0%, rgba(226,234,250,0.45) 0%, transparent 55%)",
+                }}
+              />
+
+              {/* ── Left accent bar with sector-colored glow on hover ── */}
+              <div
+                className="absolute left-0 top-0 bottom-0 w-[3px] rounded-l-[16px]"
+                style={{
+                  background: isHovered
+                    ? `linear-gradient(180deg, ${activeItem.accent} 0%, ${activeItem.accent}55 100%)`
+                    : "linear-gradient(180deg, rgba(203,213,230,0.35) 0%, rgba(203,213,230,0.12) 100%)",
+                  boxShadow: isHovered ? `2px 0 14px ${activeItem.accent}30` : "none",
+                  transition: "background 280ms ease, box-shadow 280ms ease",
+                }}
+              />
+
+              {/* ── Inner radial glow — sector-tinted flood from left ── */}
+              <div
+                className="absolute inset-0 pointer-events-none rounded-[16px]"
+                style={{
+                  opacity: isHovered ? 1 : 0,
+                  background: `radial-gradient(ellipse at 0% 60%, ${activeItem.accentLight} 0%, transparent 65%)`,
+                  transition: "opacity 280ms ease",
+                }}
+              />
+
+              {/* ── Card content ── */}
+              <div className="flex items-start justify-between gap-2.5 relative z-10">
+                <div className="flex flex-col gap-[5px]">
+                  {/* Sequence index */}
+                  <span
+                    className="text-[9px] font-mono font-bold tracking-[0.20em]"
+                    style={{
+                      color: isHovered ? activeItem.accent : "rgba(148,163,184,0.65)",
+                      transition: "color 260ms ease",
+                    }}
+                  >
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+
+                  {/* Solution name */}
+                  <h4
+                    className="text-[13.5px] font-bold tracking-tight leading-snug m-0"
+                    style={{
+                      color: isHovered ? "#0f172a" : "#64748b",
+                      transition: "color 260ms ease",
+                    }}
+                  >
+                    {solution.name}
+                  </h4>
+                </div>
+
+                {/* ── Arrow button — ring + halo system ── */}
+                <div
+                  className="flex items-center justify-center w-7 h-7 rounded-full shrink-0 mt-[2px]"
+                  style={{
+                    background: isHovered
+                      ? activeItem.accentLight
+                      : "linear-gradient(145deg, #ffffff 0%, #f0f4fb 100%)",
+                    border: isHovered
+                      ? `1px solid ${activeItem.accentBorder}`
+                      : "1px solid rgba(203,213,230,0.65)",
+                    boxShadow: isHovered
+                      ? `0 0 0 3px ${activeItem.accentLight}, 0 1px 4px rgba(0,0,0,0.04)`
+                      : "0 1px 3px rgba(0,0,0,0.04)",
+                    transform: isHovered ? "translateX(2px)" : "translateX(0)",
+                    transition: "all 260ms ease",
+                  }}
+                >
+                  <svg
+                    className="w-[9px] h-[9px]"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth="3"
+                    style={{
+                      color: isHovered ? activeItem.accent : "rgba(148,163,184,0.6)",
+                      transition: "color 260ms ease",
+                    }}
+                  >
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
+                  </svg>
+                </div>
+              </div>
+
+              {/* ── Shimmer underline — sweeps left→right on hover ── */}
+              <div
+                className="absolute bottom-0 left-4 right-4 h-[1.5px] rounded-sm origin-left"
+                style={{
+                  background: `linear-gradient(90deg, ${activeItem.accent}72 0%, ${activeItem.accent}20 60%, transparent 100%)`,
+                  transform: isHovered ? "scaleX(1)" : "scaleX(0)",
+                  transition: "transform 340ms cubic-bezier(.22,.68,0,1.1)",
+                }}
+              />
+            </a>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+// ─── Page Section ────────────────────────────────────────────────────────────
+
+export default function IndustrySolutions() {
+  const handleScrollToContact = (_item: PortfolioItem) => {
+    const contactSection =
+      document.getElementById("contact-us") || document.querySelector("footer");
+    contactSection?.scrollIntoView({ behavior: "smooth" });
   };
 
   return (
@@ -395,9 +613,9 @@ export default function IndustrySolutions() {
       items={industries}
       backgroundColor="#ffffff"
       cta1Label="Request Consultation"
-      cta1OnClick={handleRequestQuote}
+      cta1OnClick={handleScrollToContact}
       cta2Label="Speak to Specialist"
-      cta2OnClick={handleTalkToExpert}
+      cta2OnClick={handleScrollToContact}
       renderVisual={(item, tone, state) => (
         <TelemetryHubVisual
           activeId={state.activeId}
@@ -407,6 +625,10 @@ export default function IndustrySolutions() {
       )}
       hideSidebar={true}
       isFullHeight={false}
+      hideOverview={true}
+      renderSolutions={(activeItem: IndustryItem) => (
+        <SolutionCards activeItem={activeItem} />
+      )}
     />
   );
 }

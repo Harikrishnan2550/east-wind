@@ -91,7 +91,7 @@ function FloatingParticles() {
             style={{
               width: p.size,
               height: p.size,
-              backgroundColor: p.id % 2 === 0 ? "rgba(2, 132, 199, 0.08)" : "rgba(217, 119, 6, 0.08)",
+              backgroundColor: p.id % 2 === 0 ? "rgba(30, 62, 143, 0.06)" : "rgba(194, 32, 38, 0.06)",
               left: `${p.startX}%`,
               top: `${p.startY}%`,
             }}
@@ -122,26 +122,26 @@ export default function IntelligenceCenter() {
     <section
       id="operational-impact"
       ref={containerRef}
-      className="relative z-10 w-full py-[120px] max-sm:py-20 border-t border-b border-slate-200 overflow-hidden bg-slate-50"
+      className="relative z-10 w-full py-[120px] max-sm:py-20 border-t border-b border-slate-200/60 overflow-hidden bg-transparent"
     >
       {/* Floating Particles in background */}
       <FloatingParticles />
 
       {/* Decorative blurred gradient background blobs */}
-      <div className="absolute top-[10%] left-[5%] w-[400px] h-[400px] bg-[radial-gradient(circle,rgba(2,132,199,0.04)_0%,transparent_70%)] blur-[60px] pointer-events-none z-0" />
-      <div className="absolute bottom-[10%] right-[5%] w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(217,119,6,0.04)_0%,transparent_70%)] blur-[80px] pointer-events-none z-0" />
+      <div className="absolute top-[10%] left-[5%] w-[400px] h-[400px] bg-[radial-gradient(circle,rgba(30,62,143,0.08)_0%,transparent_70%)] blur-[60px] pointer-events-none z-0" />
+      <div className="absolute bottom-[10%] right-[5%] w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(194,32,38,0.08)_0%,transparent_70%)] blur-[80px] pointer-events-none z-0" />
 
       <div className="max-w-[1400px] mx-auto px-10 max-sm:px-5 relative z-10">
         
         {/* Section Header */}
         <div className="mb-[70px] max-w-[800px]">
-          <span className="block mb-4 text-[#0F5F93] uppercase font-mono text-[0.75rem] font-bold tracking-widest">
+          <span className="block mb-4 text-[#c22026] uppercase font-mono text-[0.75rem] font-bold tracking-widest">
             Operational Performance Metrics
           </span>
-          <h2 className="text-[3rem] max-sm:text-[2.2rem] text-[#0F172A] mb-6 tracking-tight font-extrabold leading-[1.1]">
+          <h2 className="text-[3rem] max-sm:text-[2.2rem] text-white mb-6 tracking-tight font-extrabold leading-[1.1] uppercase">
             Operational Impact
           </h2>
-          <p className="text-[1.2rem] max-sm:text-[1.1rem] text-slate-600 leading-relaxed font-normal m-0">
+          <p className="text-[1.2rem] max-sm:text-[1.1rem] text-slate-300 leading-relaxed font-normal m-0">
             Turning industrial intelligence into measurable operational outcomes across energy, infrastructure, safety, and mission-critical environments.
           </p>
         </div>
@@ -151,18 +151,18 @@ export default function IntelligenceCenter() {
           
           {/* Card 1: Large Featured Card (AI-Powered Operational Intelligence) */}
           <motion.div 
-            className="col-span-2 max-md:col-span-1 flex flex-col justify-between bg-white/75 backdrop-blur-md border border-[#0f5f93]/10 rounded-3xl p-10 max-sm:p-6 relative overflow-hidden shadow-sm transition-all duration-400 ease-[cubic-bezier(0.16,1,0.3,1)] hover:border-[#0f5f93]/20 hover:shadow-md hover:-translate-y-1"
+            className="spatial-panel col-span-2 max-md:col-span-1 flex flex-col justify-between p-10 max-sm:p-6 relative overflow-hidden transition-all duration-400 ease-[cubic-bezier(0.16,1,0.3,1)] hover:border-[#1e3e8f]/20 hover:shadow-[0_30px_60px_-15px_rgba(15,23,42,0.08)]"
             whileHover={{ y: -5 }}
           >
             {/* Top Row: Info */}
             <div className="max-w-[60%] max-md:max-w-full relative z-10">
-              <span className="font-mono text-[0.7rem] text-[#0f5f93] font-bold tracking-widest uppercase block mb-3">
+              <span className="font-mono text-[0.7rem] text-[#1e3e8f] font-bold tracking-widest uppercase block mb-3">
                 Core Engine
               </span>
-              <h3 className="text-[1.8rem] font-extrabold text-[#0F172A] mb-4 tracking-tight leading-snug">
+              <h3 className="text-[1.8rem] font-extrabold text-slate-900 mb-4 tracking-tight leading-snug uppercase">
                 AI-Powered Operational Intelligence
               </h3>
-              <p className="text-[1rem] text-slate-600 leading-relaxed m-0">
+              <p className="text-[1rem] text-slate-600 leading-relaxed m-0 font-medium">
                 Transforming raw industrial data into predictive actions before failures occur.
               </p>
             </div>
@@ -172,13 +172,13 @@ export default function IntelligenceCenter() {
               <svg width="100%" height="100%" viewBox="0 0 200 200" fill="none">
                 <defs>
                   <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
-                    <stop offset="0%" stopColor="#38bdf8" stopOpacity="0.4" />
-                    <stop offset="100%" stopColor="#38bdf8" stopOpacity="0" />
+                    <stop offset="0%" stopColor="#1e3e8f" stopOpacity="0.4" />
+                    <stop offset="100%" stopColor="#1e3e8f" stopOpacity="0" />
                   </radialGradient>
                   <linearGradient id="streamGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stopColor="#ef4444" stopOpacity="0.1" />
-                    <stop offset="50%" stopColor="#38bdf8" stopOpacity="0.6" />
-                    <stop offset="100%" stopColor="#38bdf8" stopOpacity="1" />
+                    <stop offset="0%" stopColor="#c22026" stopOpacity="0.15" />
+                    <stop offset="50%" stopColor="#1e3e8f" stopOpacity="0.6" />
+                    <stop offset="100%" stopColor="#1e3e8f" stopOpacity="1" />
                   </linearGradient>
                 </defs>
                 
@@ -191,7 +191,7 @@ export default function IntelligenceCenter() {
                   animate={{ scale: [0.9, 1.1, 0.9], opacity: [0.6, 0.9, 0.6] }}
                   transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
                 />
-                <circle cx="150" cy="100" r="12" fill="#0f5f93" />
+                <circle cx="150" cy="100" r="12" fill="#1e3e8f" />
                 <motion.circle 
                   cx="150" 
                   cy="100" 
@@ -200,7 +200,7 @@ export default function IntelligenceCenter() {
                   animate={{ scale: [1, 1.3, 1] }}
                   transition={{ duration: 2, repeat: Infinity }}
                 />
-                <circle cx="150" cy="100" r="18" stroke="#38bdf8" strokeWidth="1" strokeDasharray="3 3" />
+                <circle cx="150" cy="100" r="18" stroke="#1e3e8f" strokeWidth="1" strokeDasharray="3 3" />
 
                 {/* Flowing Streams */}
                 <motion.path 
@@ -231,9 +231,9 @@ export default function IntelligenceCenter() {
             </div>
 
             {/* Bottom Row: Metrics */}
-            <div className="grid grid-cols-2 gap-6 border-t border-slate-900/5 pt-[30px] mt-[30px] relative z-10">
+            <div className="grid grid-cols-2 gap-6 border-t border-slate-200/60 pt-[30px] mt-[30px] relative z-10">
               <div>
-                <div className="text-[2.5rem] font-extrabold text-[#0F172A] font-mono leading-none">
+                <div className="text-[2.5rem] font-extrabold text-slate-900 font-mono leading-none">
                   <CountUp value={92} suffix="%" />
                 </div>
                 <div className="text-[0.85rem] text-slate-500 mt-1.5 font-bold">
@@ -241,7 +241,7 @@ export default function IntelligenceCenter() {
                 </div>
               </div>
               <div>
-                <div className="text-[2.5rem] font-extrabold text-accent-red font-mono leading-none">
+                <div className="text-[2.5rem] font-extrabold text-[#c22026] font-mono leading-none">
                   <CountUp value={0.8} decimals={1} suffix="s" />
                 </div>
                 <div className="text-[0.85rem] text-slate-500 mt-1.5 font-bold">
@@ -253,17 +253,17 @@ export default function IntelligenceCenter() {
 
           {/* Card 2: System Availability */}
           <motion.div 
-            className="col-span-1 flex flex-col justify-between bg-white/75 backdrop-blur-md border border-slate-900/5 rounded-3xl p-10 max-sm:p-6 shadow-sm transition-all duration-400 ease-[cubic-bezier(0.16,1,0.3,1)] hover:border-[#0f5f93]/15 hover:shadow-md hover:-translate-y-1"
+            className="spatial-panel col-span-1 flex flex-col justify-between p-10 max-sm:p-6 transition-all duration-400 ease-[cubic-bezier(0.16,1,0.3,1)] hover:border-[#1e3e8f]/20 hover:shadow-[0_30px_60px_-15px_rgba(15,23,42,0.08)]"
             whileHover={{ y: -5 }}
           >
             <div>
               <span className="font-mono text-[0.7rem] text-slate-500 font-bold tracking-widest uppercase block mb-2">
                 Reliability
               </span>
-              <h3 className="text-[1.4rem] font-extrabold text-[#0F172A] mb-2 leading-snug">
+              <h3 className="text-[1.4rem] font-extrabold text-slate-900 mb-2 leading-snug uppercase">
                 System Availability
               </h3>
-              <p className="text-[0.9rem] text-slate-600 leading-normal m-0">
+              <p className="text-[0.9rem] text-slate-600 leading-normal m-0 font-medium">
                 Maintaining uninterrupted visibility across distributed assets.
               </p>
             </div>
@@ -275,7 +275,7 @@ export default function IntelligenceCenter() {
                   cx="50" 
                   cy="50" 
                   r="42" 
-                  stroke="#E2E8F0" 
+                  stroke="rgba(15,23,42,0.05)" 
                   strokeWidth="6" 
                   fill="none" 
                 />
@@ -283,7 +283,7 @@ export default function IntelligenceCenter() {
                   cx="50" 
                   cy="50" 
                   r="42" 
-                  stroke="#0f5f93" 
+                  stroke="#1e3e8f" 
                   strokeWidth="7" 
                   fill="none" 
                   strokeLinecap="round"
@@ -294,29 +294,29 @@ export default function IntelligenceCenter() {
                   transform="rotate(-90 50 50)"
                 />
               </svg>
-              <div className="absolute text-[1.6rem] font-extrabold text-[#0F172A] font-mono text-center">
+              <div className="absolute text-[1.6rem] font-extrabold text-slate-900 font-mono text-center">
                 <CountUp value={99.8} decimals={1} suffix="%" />
               </div>
             </div>
 
-            <div className="text-[0.8rem] text-slate-500 text-center border-t border-slate-900/5 pt-4 font-semibold">
+            <div className="text-[0.8rem] text-slate-500 text-center border-t border-slate-200/60 pt-4 font-semibold">
               Enterprise Grade SLA Guaranteed
             </div>
           </motion.div>
 
           {/* Card 3: Maintenance Optimization */}
           <motion.div 
-            className="col-span-1 flex flex-col justify-between bg-white/75 backdrop-blur-md border border-slate-900/5 rounded-3xl p-10 max-sm:p-6 shadow-sm transition-all duration-400 ease-[cubic-bezier(0.16,1,0.3,1)] hover:border-[#c2410c]/15 hover:shadow-md hover:-translate-y-1"
+            className="spatial-panel col-span-1 flex flex-col justify-between p-10 max-sm:p-6 transition-all duration-400 ease-[cubic-bezier(0.16,1,0.3,1)] hover:border-[#c22026]/20 hover:shadow-[0_30px_60px_-15px_rgba(15,23,42,0.08)]"
             whileHover={{ y: -5 }}
           >
             <div>
-              <span className="font-mono text-[0.7rem] text-accent-red font-bold tracking-widest uppercase block mb-2">
+              <span className="font-mono text-[0.7rem] text-[#c22026] font-bold tracking-widest uppercase block mb-2">
                 Cost Reduction
               </span>
-              <h3 className="text-[1.4rem] font-extrabold text-[#0F172A] mb-2 leading-snug">
+              <h3 className="text-[1.4rem] font-extrabold text-slate-900 mb-2 leading-snug uppercase">
                 Maintenance Optimization
               </h3>
-              <p className="text-[0.9rem] text-slate-600 leading-normal m-0">
+              <p className="text-[0.9rem] text-slate-600 leading-normal m-0 font-medium">
                 Reduction in unplanned maintenance costs through predictive analytics.
               </p>
             </div>
@@ -326,8 +326,8 @@ export default function IntelligenceCenter() {
               <svg width="100%" height="100%" viewBox="0 0 200 80" preserveAspectRatio="none" fill="none">
                 <defs>
                   <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stopColor="#ef4444" stopOpacity="0.25" />
-                    <stop offset="100%" stopColor="#ef4444" stopOpacity="0" />
+                    <stop offset="0%" stopColor="#c22026" stopOpacity="0.25" />
+                    <stop offset="100%" stopColor="#c22026" stopOpacity="0" />
                   </linearGradient>
                 </defs>
                 {/* Area path */}
@@ -341,7 +341,7 @@ export default function IntelligenceCenter() {
                 {/* Line path */}
                 <motion.path
                   d="M 0,80 Q 40,75 80,45 T 160,25 T 200,5"
-                  stroke="#ef4444"
+                  stroke="#c22026"
                   strokeWidth="3"
                   strokeLinecap="round"
                   initial={{ pathLength: 0 }}
@@ -353,7 +353,7 @@ export default function IntelligenceCenter() {
                   cx="200" 
                   cy="5" 
                   r="5" 
-                  fill="#ef4444"
+                  fill="#c22026"
                   initial={{ scale: 0 }}
                   animate={isInView ? { scale: 1 } : {}}
                   transition={{ delay: 1.8, duration: 0.3 }}
@@ -361,9 +361,9 @@ export default function IntelligenceCenter() {
               </svg>
             </div>
 
-            <div className="flex justify-between items-end border-t border-slate-900/5 pt-4">
+            <div className="flex justify-between items-end border-t border-slate-200/60 pt-4">
               <span className="text-[0.85rem] text-slate-500 font-bold">Total Reduction</span>
-              <strong className="text-[1.8rem] text-accent-red font-mono leading-none font-extrabold">
+              <strong className="text-[1.8rem] text-[#c22026] font-mono leading-none font-extrabold">
                 <CountUp value={42} suffix="%" />
               </strong>
             </div>
@@ -371,17 +371,17 @@ export default function IntelligenceCenter() {
 
           {/* Card 4: Safety Performance */}
           <motion.div 
-            className="col-span-1 flex flex-col justify-between bg-white/75 backdrop-blur-md border border-slate-900/5 rounded-3xl p-10 max-sm:p-6 shadow-sm transition-all duration-400 ease-[cubic-bezier(0.16,1,0.3,1)] hover:border-[#0f5f93]/15 hover:shadow-md hover:-translate-y-1"
+            className="spatial-panel col-span-1 flex flex-col justify-between p-10 max-sm:p-6 transition-all duration-400 ease-[cubic-bezier(0.16,1,0.3,1)] hover:border-[#1e3e8f]/20 hover:shadow-[0_30px_60px_-15px_rgba(15,23,42,0.08)]"
             whileHover={{ y: -5 }}
           >
             <div>
-              <span className="font-mono text-[0.7rem] text-[#0f5f93] font-bold tracking-widest uppercase block mb-2">
+              <span className="font-mono text-[0.7rem] text-[#1e3e8f] font-bold tracking-widest uppercase block mb-2">
                 HSE Excellence
               </span>
-              <h3 className="text-[1.4rem] font-extrabold text-[#0F172A] mb-2 leading-snug">
+              <h3 className="text-[1.4rem] font-extrabold text-slate-900 mb-2 leading-snug uppercase">
                 Safety Performance
               </h3>
-              <p className="text-[0.9rem] text-slate-600 leading-normal m-0">
+              <p className="text-[0.9rem] text-slate-600 leading-normal m-0 font-medium">
                 Faster incident identification and response across operational sites.
               </p>
             </div>
@@ -390,16 +390,16 @@ export default function IntelligenceCenter() {
             <div className="h-[90px] flex items-center justify-center relative">
               <div className="relative w-[50px] h-[50px]">
                 <motion.div 
-                  className="absolute inset-[-10px] border-2 border-[#38bdf8]/30 rounded-full"
+                  className="absolute inset-[-10px] border-2 border-[#1e3e8f]/30 rounded-full"
                   animate={{ scale: [1, 1.8, 1], opacity: [0.8, 0, 0.8] }}
                   transition={{ duration: 2.5, repeat: Infinity, ease: "easeOut" }}
                 />
                 <motion.div 
-                  className="absolute inset-[-20px] border border-[#38bdf8]/15 rounded-full"
+                  className="absolute inset-[-20px] border border-[#1e3e8f]/15 rounded-full"
                   animate={{ scale: [1, 2.2, 1], opacity: [0.6, 0, 0.6] }}
                   transition={{ duration: 2.5, repeat: Infinity, ease: "easeOut", delay: 0.8 }}
                 />
-                <div className="absolute inset-0 bg-[#0f5f93] rounded-full flex items-center justify-center shadow-lg">
+                <div className="absolute inset-0 bg-[#1e3e8f] rounded-full flex items-center justify-center shadow-lg">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="2.5">
                     <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
                   </svg>
@@ -407,9 +407,9 @@ export default function IntelligenceCenter() {
               </div>
             </div>
 
-            <div className="flex justify-between items-end border-t border-slate-900/5 pt-4">
+            <div className="flex justify-between items-end border-t border-slate-200/60 pt-4">
               <span className="text-[0.85rem] text-slate-500 font-bold">Incident Reduction</span>
-              <strong className="text-[1.8rem] text-[#0f5f93] font-mono leading-none font-extrabold">
+              <strong className="text-[1.8rem] text-[#1e3e8f] font-mono leading-none font-extrabold">
                 <CountUp value={90} suffix="%" />
               </strong>
             </div>
@@ -417,17 +417,17 @@ export default function IntelligenceCenter() {
 
           {/* Card 5: Decision Acceleration */}
           <motion.div 
-            className="col-span-1 flex flex-col justify-between bg-white/75 backdrop-blur-md border border-slate-900/5 rounded-3xl p-10 max-sm:p-6 shadow-sm transition-all duration-400 ease-[cubic-bezier(0.16,1,0.3,1)] hover:border-[#0f5f93]/15 hover:shadow-md hover:-translate-y-1"
+            className="spatial-panel col-span-1 flex flex-col justify-between p-10 max-sm:p-6 transition-all duration-400 ease-[cubic-bezier(0.16,1,0.3,1)] hover:border-[#1e3e8f]/20 hover:shadow-[0_30px_60px_-15px_rgba(15,23,42,0.08)]"
             whileHover={{ y: -5 }}
           >
             <div>
               <span className="font-mono text-[0.7rem] text-slate-500 font-bold tracking-widest uppercase block mb-2">
                 Speed
               </span>
-              <h3 className="text-[1.4rem] font-extrabold text-[#0F172A] mb-2 leading-snug">
+              <h3 className="text-[1.4rem] font-extrabold text-slate-900 mb-2 leading-snug uppercase">
                 Decision Acceleration
               </h3>
-              <p className="text-[0.9rem] text-slate-600 leading-normal m-0">
+              <p className="text-[0.9rem] text-slate-600 leading-normal m-0 font-medium">
                 Instant access to operational insights across facilities and field teams.
               </p>
             </div>
@@ -437,7 +437,7 @@ export default function IntelligenceCenter() {
               <div className="absolute inset-x-0 h-[2px] bg-slate-200 z-0" />
               
               <motion.div 
-                className="absolute inset-x-0 h-[2px] bg-gradient-to-r from-transparent via-[#0f5f93] to-transparent z-10"
+                className="absolute inset-x-0 h-[2px] bg-gradient-to-r from-transparent via-[#1e3e8f] to-transparent z-10"
                 animate={{ left: ["-100%", "100%"] }}
                 transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
               />
@@ -446,17 +446,17 @@ export default function IntelligenceCenter() {
                 <div 
                   key={idx} 
                   className={`w-6 h-6 rounded-full ${
-                    idx === 2 ? "bg-accent-red" : "bg-white"
-                  } border-2 ${idx === 2 ? "border-accent-red" : "border-[#0f5f93]"} z-20 flex items-center justify-center shadow-sm`}
+                    idx === 2 ? "bg-[#c22026] border-[#c22026]" : "bg-white border-slate-300"
+                  } border-2 z-20 flex items-center justify-center shadow-sm`}
                 >
-                  <div className={`w-2 h-2 rounded-full ${idx === 2 ? "bg-white" : "bg-[#0f5f93]"}`} />
+                  <div className={`w-2 h-2 rounded-full ${idx === 2 ? "bg-white" : "bg-[#1e3e8f]"}`} />
                 </div>
               ))}
             </div>
 
-            <div className="flex justify-between items-end border-t border-slate-900/5 pt-4">
+            <div className="flex justify-between items-end border-t border-slate-200/60 pt-4">
               <span className="text-[0.85rem] text-slate-500 font-bold">Latency</span>
-              <strong className="text-[1.5rem] text-[#c2410c] font-black uppercase tracking-tight">
+              <strong className="text-[1.5rem] text-[#c22026] font-black uppercase tracking-tight">
                 Real-Time
               </strong>
             </div>
@@ -464,33 +464,33 @@ export default function IntelligenceCenter() {
 
           {/* Card 6: Integrated Ecosystem */}
           <motion.div 
-            className="col-span-3 max-lg:col-span-2 max-md:col-span-1 flex flex-col justify-between bg-white/75 backdrop-blur-md border border-slate-900/5 rounded-3xl p-10 max-sm:p-6 shadow-sm transition-all duration-400 ease-[cubic-bezier(0.16,1,0.3,1)] hover:border-[#c2410c]/15 hover:shadow-md hover:-translate-y-1"
+            className="spatial-panel col-span-3 max-lg:col-span-2 max-md:col-span-1 flex flex-col justify-between p-10 max-sm:p-6 transition-all duration-400 ease-[cubic-bezier(0.16,1,0.3,1)] hover:border-[#c22026]/20 hover:shadow-[0_30px_60px_-15px_rgba(15,23,42,0.08)]"
             whileHover={{ y: -5 }}
           >
             <div className="grid grid-cols-2 gap-10 w-full items-center max-md:grid-cols-1 max-md:gap-6">
               
               {/* Left Side: Text */}
               <div>
-                <span className="font-mono text-[0.7rem] text-[#c2410c] font-bold tracking-widest uppercase block mb-3">
+                <span className="font-mono text-[0.7rem] text-[#c22026] font-bold tracking-widest uppercase block mb-3">
                   Unified Security & Diagnostics
                 </span>
-                <h3 className="text-[1.8rem] font-extrabold text-[#0F172A] mb-4 tracking-tight leading-snug">
+                <h3 className="text-[1.8rem] font-extrabold text-slate-900 mb-4 tracking-tight leading-snug uppercase">
                   Integrated Ecosystem
                 </h3>
-                <p className="text-[1rem] text-slate-600 leading-relaxed m-0">
+                <p className="text-[1rem] text-slate-600 leading-relaxed m-0 font-medium">
                   Seamless cross-layer integrity loops syncing physical infrastructure, cyber boundary shielding, and neural models into a single outcome dashboard.
                 </p>
               </div>
 
               {/* Right Side: Visual connected nodes */}
-              <div className="relative h-[200px] flex items-center justify-center rounded-2xl bg-slate-50/50 border border-dashed border-slate-900/5 overflow-hidden">
+              <div className="relative h-[200px] flex items-center justify-center rounded-2xl bg-white/20 border border-slate-200/50 overflow-hidden">
                 {/* Visual network lines */}
                 <svg className="absolute inset-0 w-full h-full pointer-events-none">
-                  <line x1="25%" y1="30%" x2="75%" y2="30%" stroke="rgba(0,0,0,0.05)" strokeWidth="1" />
-                  <line x1="25%" y1="30%" x2="50%" y2="70%" stroke="rgba(0,0,0,0.05)" strokeWidth="1" />
-                  <line x1="75%" y1="30%" x2="50%" y2="70%" stroke="rgba(0,0,0,0.05)" strokeWidth="1" />
-                  <line x1="20%" y1="70%" x2="50%" y2="70%" stroke="rgba(0,0,0,0.05)" strokeWidth="1" />
-                  <line x1="80%" y1="70%" x2="50%" y2="70%" stroke="rgba(0,0,0,0.05)" strokeWidth="1" />
+                  <line x1="25%" y1="30%" x2="75%" y2="30%" stroke="rgba(15,23,42,0.08)" strokeWidth="1" />
+                  <line x1="25%" y1="30%" x2="50%" y2="70%" stroke="rgba(15,23,42,0.08)" strokeWidth="1" />
+                  <line x1="75%" y1="30%" x2="50%" y2="70%" stroke="rgba(15,23,42,0.08)" strokeWidth="1" />
+                  <line x1="20%" y1="70%" x2="50%" y2="70%" stroke="rgba(15,23,42,0.08)" strokeWidth="1" />
+                  <line x1="80%" y1="70%" x2="50%" y2="70%" stroke="rgba(15,23,42,0.08)" strokeWidth="1" />
                 </svg>
 
                 {/* Nodes layout */}
@@ -504,10 +504,10 @@ export default function IntelligenceCenter() {
                     return (
                       <motion.div
                         key={nodeName}
-                        className="p-[10px_8px] bg-white rounded-xl text-[0.75rem] font-bold text-slate-800 text-center shadow-sm cursor-default transition-all duration-180 border"
+                        className="p-[10px_8px] bg-white/60 backdrop-blur-md rounded-xl text-[0.75rem] font-bold text-slate-800 text-center shadow-sm cursor-default transition-all duration-180 border"
                         style={{
-                          borderColor: isOrange ? "rgba(217, 119, 6, 0.15)" : "rgba(2, 132, 199, 0.15)",
-                          "--hover-border": isOrange ? "#c2410c" : "#0f5f93",
+                          borderColor: isOrange ? "rgba(194, 32, 38, 0.15)" : "rgba(30, 62, 143, 0.15)",
+                          "--hover-border": isOrange ? "#c22026" : "#1e3e8f",
                         } as React.CSSProperties}
                         animate={{
                           y: [0, idx % 2 === 0 ? -4 : 4, 0]
@@ -521,7 +521,8 @@ export default function IntelligenceCenter() {
                         whileHover={{
                           scale: 1.05,
                           borderColor: "var(--hover-border)",
-                          boxShadow: "0 4px 12px rgba(0,0,0,0.05)"
+                          boxShadow: "0 4px 20px rgba(15,23,42,0.08)",
+                          backgroundColor: "rgba(255, 255, 255, 0.9)"
                         }}
                       >
                         {nodeName}
