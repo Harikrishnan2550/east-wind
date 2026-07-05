@@ -1,4 +1,4 @@
-// app/solutions/[id]/page.tsx
+// src/app/solutions/[id]/page.tsx
 
 import Link from "next/link";
 import { Poppins } from "next/font/google";
@@ -6,6 +6,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import ProductActions from "@/components/ProductActions";
 import MimesEcosystem from "@/components/MimesEcosystem";
+import { productsDb as hardwareDb, ProductItem, getProductImageUrl } from "@/data/productsData";
 
 // Initialize Poppins font for clean corporate presentation
 const poppins = Poppins({
@@ -32,7 +33,7 @@ interface ProductDetailsData {
   imageUrl: string;
 }
 
-const productsDb: Record<string, ProductDetailsData> = {
+const solutionsDb: Record<string, ProductDetailsData> = {
   "mimes": {
     title: "MIMES Wireless IIoT Platform",
     subLabel: "Wireless Industrial Telemetry",
@@ -200,6 +201,163 @@ const productsDb: Record<string, ProductDetailsData> = {
     ],
     applications: ["High-Security Borders", "Substation E-Houses", "Analyser Shelter Protection", "Bulk Storage Tank Foundations"],
     imageUrl: "/critical_infrastructure.webp"
+  },
+  "oil-and-gas": {
+    title: "Oil & Gas Industry Solutions",
+    subLabel: "Intelligent Hydrocarbon Operations",
+    tagline: "Fusing Intrinsically Safe Telemetry and Active Suppression in ATEX Zone 0/1 Environments",
+    accent: "blue",
+    description: "Deploying high-compliance telemetry grids, toxic gas mappings, and automated foam loops to safeguard upstream wellheads, desert pipelines, and downstream petrochemical tank farms.",
+    detailedContent: "Our custom safety integrations protect the region's most critical oil and gas processing blocks. By combining self-healing wireless sensor networks with high-capacity firefighting systems and positive-pressure chambers, we eliminate the need for costly copper wire trenches while reinforcing site safety. Every deployment adheres to strict KSA Civil Defense, Aramco, and HCIS directives.",
+    features: [
+      "End-to-End ISA 100 wireless gas detection system",
+      "Plant Operations (Plant OPS)",
+      "TGR(temporary refuge chamber)",
+      "Tank farm fire fighting",
+      "LER",
+      "Analyzer shelters",
+      "Digital mobility-x shielder",
+      "HSE consultancy",
+      "Air loops systems",
+      "H2s shelter rental",
+      "Breathing air cascade system",
+      "Explosion proof design consultancy"
+    ],
+    compliance: ["Saudi Civil Defense Approved", "HCIS SAF-01 / SAF-12 Compliant", "ATEX / IECEx Zone 0 Certification"],
+    specs: [
+      { label: "Wireless Protocol", value: "ISA100.11a / WirelessHART secure mesh" },
+      { label: "Hazard Classification", value: "Class I Division 1 / ATEX Zone 0 & 1" },
+      { label: "Enclosure Protection", value: "IP66 / IP67 NEMA 4X certified" },
+      { label: "Response Latency", value: "< 1.0s loop-to-SCADA propagation" }
+    ],
+    benefits: [
+      "Zero field trenching or civil cabling excavation required",
+      "High-energy suppression minimizes water utility consumption by 90%",
+      "Real-time operator tracking and digitized work clearances"
+    ],
+    applications: ["Offshore Drilling Rigs", "Downstream Refineries", "Desert Pipeline Nodes", "Petrochemical Tank Farms"],
+    imageUrl: "/predictive_intelligence.webp"
+  },
+  "petrochemicals": {
+    title: "Petrochemical Infrastructure Solutions",
+    subLabel: "Process Hazard Control",
+    tagline: "Physics-Informed ML Diagnostics and SIL2 Wireless Safety Arrays",
+    accent: "blue",
+    description: "Optimizing downstream chemical refining ecosystems with predictive anomaly diagnostics, high-fidelity wireless telemetry layers, and mission-critical emergency command platforms.",
+    detailedContent: "Downstream chemical operations demand continuous process uptime and rapid leak mitigation. We integrate advanced Neural Network diagnostic engines that calculate asset degradation hours before failure, paired with SIL2 certified wireless gas detection loop safety barriers and high-noise substation telemetry.",
+    features: [
+      "Smart factories",
+      "Plant Ai",
+      "Wireless data acquisition",
+      "SIL2 wireless gas detection systems",
+      "ISA 100, LUARA, HART, Wireless systems",
+      "Emergency response solution"
+    ],
+    compliance: ["IEC 61508 SIL 2 functional safety indices", "HCIS SEC-09 Cybersecurity Guidelines", "SASO and international IEEE directives"],
+    specs: [
+      { label: "AI Prediction Accuracy", value: "99.4% F1 anomaly F1-score prediction window" },
+      { label: "Signal Latency", value: "< 50ms per sensor telemetry channel" },
+      { label: "Substation Compliance", value: "IEC 61850 grid integration standard" },
+      { label: "Mesh Node Capacity", value: "Up to 500 nodes per routing gateway link" }
+    ],
+    benefits: [
+      "Predictive diagnostics lower repair overheads by up to 42%",
+      "SIL2 functional loops prevent catastrophic runaway incidents",
+      "High-noise radio systems override electromagnetic substation interference"
+    ],
+    applications: ["Ethylene Crackers", "Polymer Processing Blocks", "Chemical Storage Hubs", "Substation E-Houses"],
+    imageUrl: "/industrial_digitalization.webp"
+  },
+  "civil-defense": {
+    title: "Civil Defense & Military Solutions",
+    subLabel: "Tactical Emergency Incident Command",
+    tagline: "AI-Integrated Fleet Telemetry, Rapid Intervention Vehicles, and Heavy Rescue Apparata",
+    accent: "orange",
+    description: "Equipping public safety, civil protection, and regional defense forces with heavy tactical command vehicles, specialized life support fleets, and high-expansion foam systems.",
+    detailedContent: "In critical urban and industrial emergencies, response speed and equipment reliability dictate outcomes. We design, manufacture, and integrate specialized firefighting vehicles and tactical apparatus matching Saudi Civil Defense mandates, complete with on-board telemetry, SCBA cascade charging, and CBRN hermetic overpressure cabins.",
+    features: [
+      "Asset management systems AI integrated fire trucks",
+      "Rescue intervention truck (RIV)",
+      "Compressed air form system (CAFS)",
+      "SCBA trucks",
+      "CBRN Vehicles",
+      "Emergency response system"
+    ],
+    compliance: ["KSA Civil Defense General Directorate approval", "NFPA 1901 / NFPA 1971 design standards", "CBRN military protection validation"],
+    specs: [
+      { label: "Extinguishing Standard", value: "One Seven CAFS hyper-expansion loop" },
+      { label: "Water Savings Margin", value: "Up to 90% water footprint conservation" },
+      { label: "Strut Lift Index", value: "Exceeding 20 metric tons capacity benchmarks" },
+      { label: "SCBA Bank Pressure", value: "350 Bar certified cascade charging" }
+    ],
+    benefits: [
+      "Slashes water usage in hydrocarbon fires, preventing runoffs",
+      "Hermetically sealed cabins isolate responders from toxic/radiological hazards",
+      "Integrated vehicle health analytics prevent critical downtime during missions"
+    ],
+    applications: ["Municipal Fire Brigades", "Industrial Refinery Responders", "Hazmat Mitigation Teams", "National Security Borders"],
+    imageUrl: "/emergency_vehicle.webp"
+  },
+  "marine-offshore": {
+    title: "Marine & Offshore Platform Solutions",
+    subLabel: "Harsh Deepwater Infrastructure Resilience",
+    tagline: "Kinetic Damage Control Systems, Hyperbaric Life Support, and Salt-Atmosphere Telemetry",
+    accent: "blue",
+    description: "Providing deepwater platform defense, automated hull breach stabilization, corrosion-proof wireless sensor meshes, and hyperbaric breathing cascade modules.",
+    detailedContent: "Offshore exploration rigs and marine vessels operate in highly corrosive, high-vibration salt atmospheres far from shore. We supply certified hyperbaric decompression chambers, H2S emergency air loop cascade rentals, and remote bulkhead flooding valves linked via ATEX marine-grade wireless gateways.",
+    features: [
+      "Damage control system",
+      "Wireless data acquisition and LAUARA 1SA 100, WIRELESS HART",
+      "H2S shelter rental",
+      "TGR",
+      "DE Compression champeers",
+      "Air loops systems",
+      "Breathing air cascade solution",
+      "Digital mobility Xshielder",
+      "Plant OPS"
+    ],
+    compliance: ["DNV / ABS Maritime Class Certifications", "ATEX / IECEx Zone 1 Explosion Protection", "EN 12021 Breathing Purity Conformance"],
+    specs: [
+      { label: "Enclosure Build", value: "316L Marine-grade stainless steel" },
+      { label: "Blast Overpressure Limit", value: "10 PSI (1.0 Bar equivalent) deflecting shield" },
+      { label: "Chamber Rating", value: "DNV certified hyperbaric pressure vessel" },
+      { label: "Radio Range Deck", value: "Up to 1,000m line-of-sight signal transmission" }
+    ],
+    benefits: [
+      "Marine-grade alloys prevent salt-corrosion decay",
+      "Bilge automation isolates hull flooding in milliseconds",
+      "Integrated breathing air cascades support continuous operations during H2S leaks"
+    ],
+    applications: ["Deepwater Oil Platforms", "Offshore Logistics Vessels", "Subsea Diving Operations", "Coast Guard Fleets"],
+    imageUrl: "/thermal_ehouse.webp"
+  },
+  "utility-power": {
+    title: "Utility & Power Grid Solutions",
+    subLabel: "Critical Grid Asset Safeguarding",
+    tagline: "SWAS Sampling System Engineering and High-Noise Substation Telemetry Layers",
+    accent: "blue",
+    description: "Hardening electrical transmission networks, high-output substations, and water treatment systems through high-noise immune telemetry and automated thermal monitoring.",
+    detailedContent: "Power grids and utility plants represent high-value national targets. We engineer Steam & Water Analysis Systems (SWAS) for thermal generation plants, alongside EMI-shielded wireless mesh links for IEC 61850 substation relays and computer-vision physical safety checking arrays.",
+    features: [
+      "Sampling systems",
+      "Wireless infrastructure",
+      "Smart Facility",
+      "Digital mobility Xshilder"
+    ],
+    compliance: ["IEEE Substation Standards Conformance", "IEC 61850 electrical grid communication rules", "Saudi Electric Company (SEC) approvals"],
+    specs: [
+      { label: "Bilge Analysis Loops", value: "Inline pH, conductivity, and dissolved oxygen" },
+      { label: "EMI Shielding Factor", value: "High-noise immune industrial radio shielding" },
+      { label: "Thermal Scanning", value: "Substation transformer continuous IR monitoring" },
+      { label: "Work Permit Link", value: "Digital permit sign-off at edge nodes" }
+    ],
+    benefits: [
+      "Protects steam turbines from dissolved silica corrosion via SWAS",
+      "Maintains reliable wireless feeds inside high electromagnetic noise fields",
+      "Automated thermal checks identify hot spots hours before grid trips occur"
+    ],
+    applications: ["High-Voltage Substations", "Thermal Power Plants", "Desalination Facilities", "Municipal Water Networks"],
+    imageUrl: "/wireless_monitoring.webp"
   }
 };
 
@@ -250,8 +408,32 @@ function getDynamicProductData(slug: string): ProductDetailsData | null {
   };
 }
 
+// Helper to filter related physical products contextually based on the active solution slug
+function getRelatedHardwareComponents(slug: string): ProductItem[] {
+  // Civil Defence Solutions Route mapping
+  if (slug === "civil-defense" || slug === "oneseven" || slug === "fire-service" || slug === "rescue-tool-kit" || slug === "helmets-for-fire-brigades") {
+    const ids = ["fire-truck", "one-seven-cafs", "sione-fire-suit", "scba-system"];
+    return hardwareDb.filter((p) => ids.includes(p.id));
+  }
+  
+  // Petrochemical and Oil / Gas mapping
+  if (slug === "oil-and-gas" || slug === "petrochemicals" || slug === "mimes" || slug === "gas-detection" || slug === "fire-gas-systems" || slug === "tridiagonal" || slug === "environmental-analysers" || slug === "flow-metering-skids" || slug === "chemical-injection-skids") {
+    const ids = ["gas-detector", "smoke-detector", "xshielder-phone", "wireless-converter", "pressure-transmitter"];
+    return hardwareDb.filter((p) => ids.includes(p.id));
+  }
+  
+  // Marine mapping
+  if (slug === "marine-offshore" || slug === "marine" || slug === "nardi" || slug === "self-contained-breathing-apparatus" || slug === "breathing-air-compressor" || slug === "air-purified-respirators" || slug === "breathing-air-cascade-systems") {
+    const ids = ["cascade-system", "polyhose-breathing", "cejn-connections", "hose-reel"];
+    return hardwareDb.filter((p) => ids.includes(p.id));
+  }
+
+  // Fallback default: show high-grade explosion proof elements
+  return hardwareDb.filter((p) => p.category === "explosion-proof-products");
+}
+
 export async function generateStaticParams() {
-  const coreSlugs = Object.keys(productsDb);
+  const coreSlugs = Object.keys(solutionsDb);
   return [...coreSlugs, ...validDynamicSlugs].map((id) => ({ id }));
 }
 
@@ -262,7 +444,7 @@ interface PageProps {
 export default async function ProductDetailPage({ params }: PageProps) {
   const { id } = await params;
   const slug = id || "";
-  const product = productsDb[slug] || getDynamicProductData(slug);
+  const product = solutionsDb[slug] || getDynamicProductData(slug);
 
   if (!product) {
     return (
@@ -285,6 +467,9 @@ export default async function ProductDetailPage({ params }: PageProps) {
   const isBlueAccent = product.accent === "blue";
   const brandColor = isBlueAccent ? "#1e3e8f" : "#c22026";
   const brandLightBg = isBlueAccent ? "#f4f7fc" : "#fffbeb";
+  
+  // Query matching devices contextually
+  const relatedHardware = getRelatedHardwareComponents(slug);
 
   return (
     <>
@@ -295,9 +480,9 @@ export default async function ProductDetailPage({ params }: PageProps) {
         {/* ── SECTION 1: ELEGANT HERO COVER ── */}
         <section className="bg-slate-50 border-b border-slate-200/60 py-16 md:py-20 w-full">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center w-full">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch w-full">
               
-              <div className="lg:col-span-7 space-y-5 w-full">
+              <div className="lg:col-span-6 space-y-5 w-full flex flex-col justify-center">
                 <div className="space-y-2">
                   <span className="text-xs font-bold uppercase tracking-[0.2em] block" style={{ color: brandColor }}>
                     {product.subLabel}
@@ -320,14 +505,12 @@ export default async function ProductDetailPage({ params }: PageProps) {
                 </div>
               </div>
 
-              <div className="lg:col-span-5 w-full">
-                <div className="bg-white border border-slate-200 p-2 rounded-lg shadow-xs overflow-hidden">
-                  <img 
-                    src={product.imageUrl} 
-                    alt={product.title} 
-                    className="w-full h-auto block rounded object-cover aspect-4/3 filter contrast-102" 
-                  />
-                </div>
+              <div className="lg:col-span-6 w-full flex flex-col">
+                <img 
+                  src={product.imageUrl} 
+                  alt={product.title} 
+                  className="w-full h-64 lg:h-full block rounded-2xl object-cover filter contrast-102" 
+                />
               </div>
 
             </div>
@@ -391,6 +574,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
             </div>
           </div>
         </section>
+        
         {slug === "mimes" && <MimesEcosystem />}
 
         {/* ── SECTION 3: PLATFORM COMPETENCIES ── */}
@@ -448,8 +632,68 @@ export default async function ProductDetailPage({ params }: PageProps) {
           </div>
         </section>
 
+        {/* ── NEW CRITICAL SECTION: SYSTEM COMPONENTS / FEATURED HARDWARE CARD GRID ── */}
+        {relatedHardware && relatedHardware.length > 0 && (
+          <section className="py-16 bg-slate-50 border-t border-b border-slate-200/60 w-full">
+            <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+              <div className="border-b border-slate-200 pb-4 w-full">
+                <span className="text-xs font-bold uppercase tracking-widest block" style={{ color: brandColor }}>
+                  System Infrastructure Elements
+                </span>
+                <h3 className="text-2xl font-bold text-slate-900 uppercase tracking-tight pt-1">
+                  Featured Hardware Components
+                </h3>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 w-full">
+                {relatedHardware.map((item) => (
+                  <Link
+                    key={item.id}
+                    href={`/products/${item.id}`}
+                    className="group relative overflow-hidden flex flex-col justify-between p-6 bg-white border border-slate-200 rounded-2xl shadow-3xs transition-all duration-300 hover:-translate-y-1 hover:shadow-md hover:border-slate-300 no-underline text-inherit"
+                  >
+                    {/* Perspective Product Image as Background */}
+                    <div 
+                      className="absolute bottom-0 right-0 w-32 h-32 pointer-events-none select-none opacity-[0.18] transition-all duration-500 ease-out group-hover:scale-105 group-hover:opacity-[0.32] z-0 bg-contain bg-no-repeat bg-right-bottom"
+                      style={{ 
+                        backgroundImage: `url(${getProductImageUrl(item)})`,
+                        filter: "brightness(1.2) contrast(1.1)"
+                      }}
+                    />
+
+                    <div className="space-y-3 relative z-10">
+                      <div className="flex justify-between items-center">
+                        <span className="text-[10px] font-mono font-bold uppercase tracking-widest text-slate-400 bg-slate-50 border border-slate-100 px-2.5 py-1 rounded-md">
+                          {item.brand}
+                        </span>
+                        <span 
+                          className="w-2 h-2 rounded-full opacity-60 transition-opacity group-hover:opacity-100" 
+                          style={{ backgroundColor: brandColor }} 
+                        />
+                      </div>
+                      <h4 className="text-base font-bold text-slate-900 tracking-tight leading-snug group-hover:text-slate-955 m-0 pr-6">
+                        {item.name}
+                      </h4>
+                      <p className="text-xs text-slate-500 leading-relaxed font-light m-0 line-clamp-3 pr-4">
+                        {item.description}
+                      </p>
+                    </div>
+
+                    <div className="pt-6 border-t border-slate-50 mt-5 flex items-center justify-between text-xs font-bold uppercase tracking-wider text-slate-400 group-hover:text-slate-800 transition-colors relative z-10">
+                      <span>View Specifications</span>
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" className="transition-transform group-hover:translate-x-0.5">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
+                      </svg>
+                    </div>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
         {/* ── SECTION 5: COMPLIANCE & BENEFITS ── */}
-        <section className="py-16 bg-slate-50 border-t border-b border-slate-200/60 w-full">
+        <section className="py-16 bg-white w-full">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
             
             <div className="space-y-6 w-full">
@@ -513,6 +757,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
             </div>
           </div>
         </section>
+        
         <Footer />
       </main>
     </>

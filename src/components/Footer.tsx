@@ -61,12 +61,11 @@ export default function Footer() {
           </span>
           <ul className="list-none flex flex-col gap-3.5 text-[0.88rem] p-0 m-0">
             {[
-              { name: "Gas Detection Systems", href: "/solutions/gas-detection" },
-              { name: "Breathing Air Compressors", href: "/solutions/breathing-air-compressor" },
-              { name: "SCBA Systems", href: "/solutions/self-contained-breathing-apparatus" },
-              { name: "Temporary Refuge Shelters", href: "/solutions/temporary-refuge-shelters" },
-              { name: "Testing & Maintenance", href: "/solutions/testing-maintenance" },
-              { name: "Calibration Services", href: "/solutions/calibration" }
+              { name: "Oil & Gas Industry", href: "/solutions/oil-and-gas" },
+              { name: "Petrochemical Infrastructure", href: "/solutions/petrochemicals" },
+              { name: "Civil Defense & Military", href: "/solutions/civil-defense" },
+              { name: "Marine & Offshore Platforms", href: "/solutions/marine-offshore" },
+              { name: "Utility & Power Grids", href: "/solutions/utility-power" }
             ].map((link) => (
               <li key={link.name}>
                 <a 

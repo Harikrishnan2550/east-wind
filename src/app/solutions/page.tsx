@@ -41,28 +41,20 @@ export default function SolutionsPage() {
       ),
       solutions: [
         {
-          name: "Wireless Gas Detection Architectures",
-          items: ["End-to-End ISA100 Wireless Loop Integration", "Self-healing mesh sensor infrastructure", "Real-time toxic & flammable gas mapping"]
+          name: "Wireless & Telemetry Systems",
+          items: ["End-End ISA 100 wireless gas detection system", "Plant OPS", "Air loops systems", "Wireless data acquisition"]
         },
         {
-          name: "Plant Operations & Control (Plant OPS)",
-          items: ["DCS control loop synchronisation topologies", "Emergency Shutdown (ESD) telemetry routing", "High-fidelity industrial data acquisition"]
+          name: "Containment & Safety Infrastructure",
+          items: ["TGR(temporary refuge chamber)", "LER", "Analyzer shelters"]
         },
         {
-          name: "Temporary Refuge Chambers (TGR)",
-          items: ["HCIS SAF-01 compliant isolation spaces", "Toxic gas isolating HVAC damper automation", "Positive-pressure independent life support modules"]
+          name: "Fire Fighting & Operations",
+          items: ["Tank farm fire fighting", "Digital mobility-x shielder", "H2s shelter rental", "Breathing air cascade system"]
         },
         {
-          name: "Tank Farm Kinetic Mitigation",
-          items: ["Automated high-expansion suppression loops", "One Seven Compressed Air Foam Systems (CAFS)", "Linear thermal detection cable arrays"]
-        },
-        {
-          name: "Process Analyzer Shelters",
-          items: ["Explosion-proof HVAC climate containment", "Continuous Emissions Monitoring (CEMS) arrays", "Zone 1 ATEX-certified shelter physics"]
-        },
-        {
-          name: "Intrinsically Safe Field Mobility",
-          items: ["Knox MDM managed ATEX Zone 1 terminal platforms", "Xshielder ultra-rugged safety smart devices", "Digitised operational risk & work permit protocols"]
+          name: "Engineering & Risk Consultancy",
+          items: ["HSE consultancy", "Explosion proof design consultancy"]
         }
       ]
     },
@@ -80,24 +72,16 @@ export default function SolutionsPage() {
       ),
       solutions: [
         {
-          name: "Smart Factory Synchronisation",
-          items: ["Asset tracking location networks & beacons", "Machine-to-machine high-noise radio loops", "Automated predictive maintenance scheduling"]
+          name: "Factory Digitalization",
+          items: ["Smart factories", "Plant Ai", "Wireless data acquisition"]
         },
         {
-          name: "Plant AI Computation Platforms",
-          items: ["Physics-Informed Neural Network (PINN) architectures", "Vibration spectrum rotating equipment anomaly engines", "Remaining Useful Life (RUL) mathematical modelling"]
+          name: "Wireless Systems & Gas Safety",
+          items: ["SIL2 wireless gas detection systems", "ISA 100, LUARA, HART, Wireless systems"]
         },
         {
-          name: "Wireless Data Acquisition Infrastructure",
-          items: ["ISA100.11a, WirelessHART, & LoRaWAN integration", "ATEX certified field mesh routing nodes", "Low-power optimized battery management grids"]
-        },
-        {
-          name: "SIL2 Wireless Safety Integration",
-          items: ["SIL2 certified wireless gas detection loops", "Fail-safe localized alarm warning telemetry", "Redundant field-to-SCADA network gateways"]
-        },
-        {
-          name: "Emergency Command Infrastructures",
-          items: ["Live thermodynamic processing plant video integration", "GIS localized emergency mapping interfaces", "Inter-agency mission-critical radio bridging"]
+          name: "Emergency Operations",
+          items: ["Emergency response solution"]
         }
       ]
     },
@@ -115,24 +99,12 @@ export default function SolutionsPage() {
       ),
       solutions: [
         {
-          name: "AI-Integrated Fleet Automation",
-          items: ["Predictive vehicle mechanical diagnostics", "Cabin-integrated telemetry arrays", "GPS emergency deployment routing optimization"]
+          name: "Fleet & Specialized Vehicles",
+          items: ["Asset management systems AI integrated fire trucks", "Rescue intervention truck (RIV)", "SCBA trucks", "CBRN Vehicles"]
         },
         {
-          name: "Rescue Intervention Assets (RIV)",
-          items: ["Rapid tactical deployment vehicle balancing", "High-yield heavy hydraulic extrication spaces", "Reinforced custom off-road structural chassis builds"]
-        },
-        {
-          name: "Compressed Air Foam System (CAFS) Integration",
-          items: ["One Seven patented hyper-expansion CAFS technology", "90% water consumption reduction performance metrics", "High-penetration class-A and class-B kinetic suppression"]
-        },
-        {
-          name: "SCBA Respiratory Supply Assets",
-          items: ["High-pressure air cascade systems integration", "On-board mobile cylinder recharging apparatus", "Continuous integrated breathing air purity evaluation"]
-        },
-        {
-          name: "CBRN Physical Threat Hardening",
-          items: ["Chemical, biological, and radiological air filtering", "Hermetically sealed overpressure cabin systems", "Remote multi-spectrum radiation tracking loops"]
+          name: "Extinguishing & Incident Response",
+          items: ["Compressed air form system (CAFS)", "Emergency response system"]
         }
       ]
     },
@@ -150,20 +122,16 @@ export default function SolutionsPage() {
       ),
       solutions: [
         {
-          name: "Kinetic Damage Control System Integration",
-          items: ["High-flow bilge ballast system automated telemetry", "Remote actuator flooding isolation valves", "Watertight bulkhead sensor networks"]
+          name: "Vessel Containment & Integrity",
+          items: ["Damage control system", "TGR", "DE Compression champeers"]
         },
         {
-          name: "Offshore Wireless Sensor Environments",
-          items: ["Corrosion-proof LoRaWAN infrastructure paths", "WirelessHART and ISA100 deep-sea platform meshes", "ATEX explosion-proof marine network gateways"]
+          name: "Wireless & Telecom Infrastructures",
+          items: ["Wireless data acquisition and LAUARA 1SA 100, WIRELESS HART", "Digital mobility Xshielder", "Plant OPS"]
         },
         {
-          name: "Hyperbaric Life Support Enclosures",
-          items: ["Decompression chamber architectural configurations", "Continuous internal atmosphere composition analysis", "Life support positive pressure emergency ventilation packs"]
-        },
-        {
-          name: "Air Loop Platforms & Core Rentals",
-          items: ["Offshore H2S emergency air loop network deployment", "High-capacity breathing air cascade configurations", "Zone 1 open-frame specialized breathing compressors"]
+          name: "Field Services & Rentals",
+          items: ["H2S shelter rental", "Air loops systems", "Breathing air cascade solution"]
         }
       ]
     },
@@ -181,16 +149,8 @@ export default function SolutionsPage() {
       ),
       solutions: [
         {
-          name: "Steam & Water Sampling System Engineering (SWAS)",
-          items: ["High-pressure boiler sample cooler architectures", "Continuous inline conductivity & pH analyzer integration", "Automated isothermal protective loop mechanics"]
-        },
-        {
-          name: "High-Noise Substation Telemetry",
-          items: ["IEC 61850 compliant wireless network layouts", "Electromagnetic interference (EMI) shielded radio loops", "Real-time transformer thermal tracking arrays"]
-        },
-        {
-          name: "Smart Utility Facility Automation",
-          items: ["Substation thermal scanning sensor grids", "Perimeter physical barrier tracking links", "Computer-vision automated safety protocol enforcement"]
+          name: "Grid Telemetry & Infrastructure",
+          items: ["Sampling systems", "Wireless infrastructure", "Smart Facility", "Digital mobility Xshilder"]
         }
       ]
     }

@@ -3,7 +3,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-const TOTAL_FRAMES = 113;
+const TOTAL_FRAMES = 85;
 
 const getFrameUrl = (index: number) => {
   let fileNum = index + 1;
@@ -19,7 +19,6 @@ export default function Hero() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const frame1Ref = useRef<HTMLDivElement>(null);
   const frame2Ref = useRef<HTMLDivElement>(null);
-  const frame3Ref = useRef<HTMLDivElement>(null);
   const indicatorRef = useRef<HTMLDivElement>(null);
   
   const [images, setImages] = useState<HTMLImageElement[]>([]);
@@ -90,26 +89,17 @@ export default function Hero() {
       const mappedProgress = Math.min(1, progress / 0.88);
 
       if (frame1Ref.current) {
-        const opacity = mappedProgress <= 0.28 ? 1 - (mappedProgress / 0.28) : 0;
+        const opacity = mappedProgress <= 0.45 ? 1 - (mappedProgress / 0.45) : 0;
         frame1Ref.current.style.opacity = String(opacity);
-        frame1Ref.current.style.pointerEvents = mappedProgress <= 0.22 ? "auto" : "none";
+        frame1Ref.current.style.pointerEvents = mappedProgress <= 0.35 ? "auto" : "none";
         frame1Ref.current.style.transform = `translate3d(0, calc(-50% - ${mappedProgress * 60}px), 0)`;
       }
 
       if (frame2Ref.current) {
-        const opacity = mappedProgress > 0.28 && mappedProgress <= 0.62
-          ? Math.min(1, (mappedProgress - 0.28) / 0.08) * (1 - (mappedProgress - 0.50) / 0.08)
-          : 0;
+        const opacity = mappedProgress > 0.45 ? Math.min(1, (mappedProgress - 0.45) / 0.10) : 0;
         frame2Ref.current.style.opacity = String(opacity);
-        frame2Ref.current.style.pointerEvents = mappedProgress > 0.32 && mappedProgress <= 0.56 ? "auto" : "none";
-        frame2Ref.current.style.transform = `translate3d(0, calc(-50% - ${(mappedProgress - 0.45) * 60}px), 0)`;
-      }
-
-      if (frame3Ref.current) {
-        const opacity = mappedProgress > 0.62 ? Math.min(1, (mappedProgress - 0.62) / 0.08) : 0;
-        frame3Ref.current.style.opacity = String(opacity);
-        frame3Ref.current.style.pointerEvents = mappedProgress > 0.66 ? "auto" : "none";
-        frame3Ref.current.style.transform = `translate3d(0, calc(-50% - ${(mappedProgress - 0.80) * 60}px), 0)`;
+        frame2Ref.current.style.pointerEvents = mappedProgress > 0.50 ? "auto" : "none";
+        frame2Ref.current.style.transform = `translate3d(0, calc(-50% - ${(mappedProgress - 0.75) * 60}px), 0)`;
       }
 
       if (indicatorRef.current) {
@@ -149,7 +139,7 @@ export default function Hero() {
   }, [images]);
 
   return (
-    <div ref={containerRef} className="h-[300vh] relative bg-white w-full" id="hero">
+    <div ref={containerRef} className="h-[200vh] relative bg-white w-full" id="hero">
       <div className="sticky top-0 left-0 w-full h-screen overflow-hidden">
         <canvas ref={canvasRef} className="absolute top-0 left-0 w-full h-full object-cover z-10 bg-black" />
         <div className="absolute inset-0 z-15 pointer-events-none" style={{ backgroundImage: "repeating-linear-gradient(to bottom, rgba(0, 240, 255, 0.01) 0px, rgba(0, 240, 255, 0.01) 1px, transparent 1px, transparent 4px)" }} />
@@ -175,12 +165,7 @@ export default function Hero() {
               <a href="#solutions" className="btn-primary">Explore MIMES Wireless</a>
             </div>
 
-            <div ref={frame3Ref} className="absolute top-1/2 left-0 w-full" style={{ opacity: 0, transform: "translate3d(0, -50%, 0)", pointerEvents: "none" }}>
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-amber-500/15 border border-amber-500/30 text-amber-500 text-[0.7rem] font-mono font-bold uppercase tracking-widest mb-6">Safety System Portfolio</div>
-              <h2 className="text-[3.5rem] max-md:text-[2.6rem] max-sm:text-[2.0rem] font-bold text-white mb-6 leading-none uppercase tracking-tight">Predictive AI & Heavy Rescue</h2>
-              <p className="text-[1.05rem] text-slate-200 mb-10 max-w-[540px] leading-relaxed">Combining high-pressure compressed air foam (CAFS) systems, specialized vehicle engineering, and AI predictive maintenance to respond to events before they compromise operations.</p>
-              <a href="#solutions" className="btn-primary">View Industry Solutions</a>
-            </div>
+
 
           </div>
         </div>

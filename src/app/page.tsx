@@ -6,6 +6,7 @@ import Hero from "@/components/Hero";
 import About from "@/components/About";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import IndustrySolutions from "@/components/IndustrySolutions";
+import TechnologyEcosystem from "@/components/TechnologyEcosystem";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -32,7 +33,10 @@ export default function Home() {
         {/* 4. Core Operational Pillars Section */}
         <WhyChooseUs />
 
-        {/* 5. Modern Interactive Contact & Quote Section */}
+        {/* 5. Technology Ecosystem Portfolio Section */}
+        <TechnologyEcosystem />
+
+        {/* 6. Modern Interactive Contact & Quote Section */}
         <Contact />
 
         {/* Global Interface Footer Information Panel */}

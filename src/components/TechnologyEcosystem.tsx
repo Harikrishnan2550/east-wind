@@ -1,6 +1,6 @@
 "use client";
 
-import InteractivePortfolioSection, { PortfolioItem } from "@/components/InteractivePortfolioSection";
+import InteractivePortfolioSection, { PortfolioItem, toneStyles } from "@/components/InteractivePortfolioSection";
 
 const products: PortfolioItem[] = [
   {
@@ -109,9 +109,28 @@ const products: PortfolioItem[] = [
   }
 ];
 
+function getEcosystemProductImage(id: string): string {
+  switch (id) {
+    case "mimes":
+      return "/products/gas-detector.png";
+    case "xshielder":
+      return "/products/xshielder-phone.png";
+    case "tridiagonal":
+      return "/products/pressure-transmitter.png";
+    case "one-seven":
+      return "/products/default-fire-fighting-rescue.png";
+    case "nardi":
+      return "/products/default-respiratory-protection.png";
+    case "tgr-solutions":
+      return "/products/wireless-converter.png";
+    default:
+      return "/products/default-explosion-proof-products.png";
+  }
+}
+
 export default function TechnologyEcosystem() {
   const handleRequestQuote = (item: PortfolioItem) => {
-    const contactSection = document.getElementById("contact");
+    const contactSection = document.getElementById("contact-us") || document.getElementById("contact");
     if (contactSection) {
       contactSection.scrollIntoView({ behavior: "smooth" });
     } else {
@@ -125,7 +144,7 @@ export default function TechnologyEcosystem() {
   };
 
   const handleTalkToExpert = (item: PortfolioItem) => {
-    const contactSection = document.getElementById("contact");
+    const contactSection = document.getElementById("contact-us") || document.getElementById("contact");
     if (contactSection) {
       contactSection.scrollIntoView({ behavior: "smooth" });
     } else {
@@ -150,6 +169,47 @@ export default function TechnologyEcosystem() {
       cta1OnClick={handleRequestQuote}
       cta2Label="Talk To Expert"
       cta2OnClick={handleTalkToExpert}
+      renderVisual={(item) => {
+        const tone = toneStyles[item.imageTone] || toneStyles.blue;
+        return (
+          <div className="product-visual min-h-[350px] max-sm:min-h-[280px] rounded-[24px] border border-slate-200/80 bg-slate-950 mb-8.5 relative overflow-hidden flex flex-col justify-between p-8 max-sm:p-6 shadow-md">
+            {/* Ambient background glow */}
+            <div 
+              className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-72 h-72 rounded-full blur-[80px] opacity-[0.16] pointer-events-none transition-all duration-700"
+              style={{ backgroundColor: tone.base }}
+            />
+            
+            {/* High-tech tech grid overlay */}
+            <div className="absolute inset-0 opacity-[0.03] pointer-events-none" style={{ backgroundImage: "radial-gradient(circle, white 1px, transparent 1px)", backgroundSize: "24px 24px" }} />
+
+            {/* Top Bar Info */}
+            <div className="relative z-10 flex justify-between items-center w-full">
+              <span className="text-[10px] font-mono font-bold uppercase tracking-widest text-slate-400 bg-white/5 border border-white/10 px-3 py-1 rounded-md">
+                {item.name} Core Hardware
+              </span>
+              <span className="w-2.5 h-2.5 rounded-full animate-pulse" style={{ backgroundColor: tone.base }} />
+            </div>
+
+            {/* Floating Product Image Visual */}
+            <div className="relative z-10 flex-grow flex items-center justify-center my-4">
+              <img 
+                src={getEcosystemProductImage(item.id)} 
+                alt={item.name} 
+                className="max-h-[200px] object-contain filter drop-shadow-[0_12px_24px_rgba(0,0,0,0.55)] transition-transform duration-500 hover:scale-105 pointer-events-none select-none"
+              />
+            </div>
+
+            {/* Bottom Specifications Bar */}
+            <div className="relative z-10 w-full pt-4 border-t border-white/5 flex flex-wrap gap-2">
+              {item.features.slice(0, 3).map((feat) => (
+                <span key={feat} className="text-[9px] font-bold uppercase tracking-wider text-slate-400 bg-white/5 px-2.5 py-1 rounded-md border border-white/5">
+                  {feat}
+                </span>
+              ))}
+            </div>
+          </div>
+        );
+      }}
     />
   );
 }

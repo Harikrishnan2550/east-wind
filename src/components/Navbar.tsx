@@ -121,6 +121,8 @@ export default function Navbar() {
     { name: "Power Optimisation Support", href: "/services/power-optimisation" },
   ];
 
+
+
   const renderChevron = (isActive: boolean) => (
     <svg
       width="14"
@@ -282,15 +284,17 @@ export default function Navbar() {
             )}
           </div>
 
-          <a
-            href="#contact-us"
+
+
+          <Link
+            href="/contact"
             className={`nav-link relative group/nav px-3.5 py-2 text-[0.76rem] font-extrabold uppercase no-underline tracking-wider rounded-full transition-all duration-200 ${
               showTransparent ? "text-white/90 hover:text-white hover:bg-white/10" : "text-slate-700 hover:text-[#1e3e8f] hover:bg-slate-100"
             }`}
           >
             <span>Contact</span>
             <span className={`absolute bottom-1.5 left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full opacity-0 scale-50 group-hover/nav:opacity-100 group-hover/nav:scale-100 transition-all duration-300 ${showTransparent ? "bg-white" : "bg-[#c22026]"}`} />
-          </a>
+          </Link>
         </nav>
 
         <div className="nav-actions hidden lg:flex items-center">
@@ -425,13 +429,15 @@ export default function Navbar() {
               )}
             </div>
 
-            <a 
-              href="#contact-us" 
+
+
+            <Link 
+              href="/contact" 
               onClick={() => setMobileMenuOpen(false)} 
               className="w-full min-h-[44px] flex items-center justify-between px-4 border border-slate-200/50 rounded-xl bg-slate-50/50 text-slate-800 text-[0.88rem] font-bold no-underline"
             >
               Contact Us
-            </a>
+            </Link>
 
             <Link 
               href="/solutions#enquire-form" 

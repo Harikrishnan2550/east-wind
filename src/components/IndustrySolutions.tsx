@@ -19,7 +19,7 @@ const industries: IndustryItem[] = [
     category: "Intelligent Hydrocarbon Operations",
     imageTone: "blue",
     overview: ["From upstream wellheads to downstream refineries, we deploy intrinsically safe instrumentation, wireless gas loops, and predictive AI analytics to prevent catastrophes and ensure continuous uptime."],
-    features: ["MIMES Wireless Gas Telemetry", "Tridiagonal AI Anomaly Forecaster", "Pepperl+Fuchs Ex-Mobility Devices"],
+    features: ["End-to-End ISA 100 wireless gas detection", "Plant Operations (Plant OPS)", "TGR (temporary refuge chamber)"],
     applications: ["CLASSIFICATION: ZONE 0 HAZARDS"],
     benefits: [{ value: "0.8s", label: "Hazard Propagation Detection Latency" }],
     num: "01",
@@ -33,12 +33,12 @@ const industries: IndustryItem[] = [
       </svg>
     ),
     solutions: [
-      { name: "Wireless Gas Detection", href: "/solutions/gas-detection" },
-      { name: "Plant Operations Systems", href: "/solutions/mimes" },
-      { name: "Toxic Gas Refuge Systems", href: "/solutions/temporary-refuge-shelters" },
-      { name: "Tank Farm Fire Fighting", href: "/solutions/oneseven" },
-      { name: "Analyzer Shelters", href: "/solutions/tgr" },
-      { name: "HSE Consultancy", href: "/solutions/testing-maintenance" },
+      { name: "End-End ISA 100 Wireless Gas Detection", href: "/solutions/oil-and-gas" },
+      { name: "Plant Operations (Plant OPS)", href: "/solutions/oil-and-gas" },
+      { name: "TGR(temporary refuge chamber)", href: "/solutions/oil-and-gas" },
+      { name: "Tank farm fire fighting", href: "/solutions/oil-and-gas" },
+      { name: "LER & Analyzer shelters", href: "/solutions/oil-and-gas" },
+      { name: "Digital mobility-x shielder", href: "/solutions/oil-and-gas" },
     ],
   },
   {
@@ -61,11 +61,12 @@ const industries: IndustryItem[] = [
       </svg>
     ),
     solutions: [
-      { name: "Damage Control Systems", href: "/solutions/diving-equipments" },
-      { name: "Wireless Infrastructure", href: "/solutions/flow-metering-skids" },
-      { name: "TGR Systems", href: "/solutions/temporary-refuge-shelters" },
-      { name: "Air Loop Systems", href: "/solutions/breathing-air-cascade-systems" },
-      { name: "Breathing Air Systems", href: "/solutions/nardi" },
+      { name: "Damage Control Systems", href: "/solutions/marine-offshore" },
+      { name: "Wireless Data Acquisition", href: "/solutions/marine-offshore" },
+      { name: "H2S Shelter Rental & Air Loops", href: "/solutions/marine-offshore" },
+      { name: "Temporary Refuge Chambers (TGR)", href: "/solutions/marine-offshore" },
+      { name: "Decompression Chambers", href: "/solutions/marine-offshore" },
+      { name: "Air Loops & Breathing Air Cascades", href: "/solutions/marine-offshore" },
     ],
   },
   {
@@ -88,10 +89,10 @@ const industries: IndustryItem[] = [
       </svg>
     ),
     solutions: [
-      { name: "Sampling Systems", href: "/solutions/environmental-analysers" },
-      { name: "Wireless Infrastructure", href: "/solutions/flow-metering-skids" },
-      { name: "Smart Facilities", href: "/solutions/test-equipment-workshop-software" },
-      { name: "Digital Mobility Solutions", href: "/solutions/explosion-proof-mobility" },
+      { name: "Sampling Systems (SWAS)", href: "/solutions/utility-power" },
+      { name: "Wireless Infrastructure", href: "/solutions/utility-power" },
+      { name: "Smart Facilities", href: "/solutions/utility-power" },
+      { name: "Digital Mobility (Xshielder)", href: "/solutions/utility-power" },
     ],
   },
   {
@@ -114,10 +115,10 @@ const industries: IndustryItem[] = [
       </svg>
     ),
     solutions: [
-      { name: "Secure Wireless Telemetry", href: "/solutions/mimes" },
-      { name: "Blast-Resistant Guard Shelters", href: "/solutions/tgr" },
-      { name: "Tactical Cyber Defense", href: "/solutions/xshielder" },
-      { name: "HCIS Approved Fencing", href: "/solutions/hipps" },
+      { name: "Secure Wireless Telemetry", href: "/solutions/civil-defense" },
+      { name: "Blast-Resistant Guard Shelters", href: "/solutions/civil-defense" },
+      { name: "Tactical Cyber Defense", href: "/solutions/civil-defense" },
+      { name: "HCIS Approved Fencing", href: "/solutions/civil-defense" },
     ],
   },
   {
@@ -140,12 +141,11 @@ const industries: IndustryItem[] = [
       </svg>
     ),
     solutions: [
-      { name: "AI Integrated Fire Trucks", href: "/solutions/oneseven" },
-      { name: "Rescue Intervention Vehicles", href: "/solutions/rescue-tool-kit" },
-      { name: "CAFS Systems", href: "/solutions/oneseven" },
-      { name: "SCBA Vehicles", href: "/solutions/self-contained-breathing-apparatus" },
-      { name: "CBRN Vehicles", href: "/solutions/chemical-protective-suits" },
-      { name: "Emergency Response Systems", href: "/solutions/thermal-imaging-camera" },
+      { name: "Asset Management Systems", href: "/solutions/civil-defense" },
+      { name: "Rescue Intervention Vehicles (RIV)", href: "/solutions/civil-defense" },
+      { name: "CAFS Systems", href: "/solutions/civil-defense" },
+      { name: "SCBA Support Trucks", href: "/solutions/civil-defense" },
+      { name: "CBRN Emergency Response Systems", href: "/solutions/civil-defense" },
     ],
   },
   {
@@ -168,11 +168,12 @@ const industries: IndustryItem[] = [
       </svg>
     ),
     solutions: [
-      { name: "Smart Factories", href: "/solutions/test-equipment-workshop-software" },
-      { name: "Plant AI", href: "/solutions/tridiagonal" },
-      { name: "Wireless Gas Detection", href: "/solutions/gas-detection" },
-      { name: "Industrial Wireless Networks", href: "/solutions/mimes" },
-      { name: "Emergency Response Systems", href: "/solutions/fire-gas-systems" },
+      { name: "Smart Factories", href: "/solutions/petrochemicals" },
+      { name: "Plant AI Diagnostics", href: "/solutions/petrochemicals" },
+      { name: "Wireless Data Acquisition", href: "/solutions/petrochemicals" },
+      { name: "SIL2 Wireless Gas Detection", href: "/solutions/petrochemicals" },
+      { name: "Wireless Systems (ISA100, LoRa)", href: "/solutions/petrochemicals" },
+      { name: "Emergency Response Solutions", href: "/solutions/petrochemicals" },
     ],
   },
 ];
